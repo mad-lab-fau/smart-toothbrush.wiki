@@ -24,7 +24,8 @@ Version 2.0_KiCad,* *Smart Toothbrush Version 2.0_Gerber_files.zip}*
 
 To order new PCBs, we have made good experiences with Aisler (<https://aisler.net/>). If you use KiCad, you can install the AISLER Push for KiCad plugin[https://community.aisler.net/t/aisler-push-for-kicad/](https://community.aisler.net/t/aisler-push-for-kicad/88/1)) to directly push the PCB design from KiCad to Aisler.  Then you PCB design is automatically checked by Aisler to avoid basic design errors. To further speedup the soldering of the SMD components and the processor to the board it is also very beneficial to directly order a **stencil** for the PCB. The old stencil can still be used if the design of the SMD pads has not changed!
 ## **Soldering the SMD components on the board** 
-If new PCBs are made, order a stencil with it to supply the solder paste on the pcb. Then it is possible to use a reflow oven (e.g the **T-962 Infrared Reflow Oven** of the MaD Lab) to solder all the smd components and the ESP32 processor to the board.
+If new PCBs are made, order a stencil with it to supply the solder paste on the pcb. Then it is possible to use a reflow oven (e.g the **T-962 Infrared Reflow Oven** of the MaD Lab) to solder all the SMD components and the ESP32 processor to the board.
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/79a8c763-0dc8-46dd-a381-8161d358a1db)
 
 Place the stencil on the left side over the PCB and apply soldering paste with a card such as credit card. After removing the stencil, solder paste should be evenly distributed over all contact surfaces. Place the parts and put the PCB in the oven according to the diagram on the right side.
 
