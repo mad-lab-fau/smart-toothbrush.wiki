@@ -111,8 +111,10 @@ How to Connect the board to the Arduino IDE:
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/4252e79f-3e41-42a0-9edf-6a48163287e4)
 
 - While flashing the code, check the **Output** if everything works as  expected
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/e50d0871-9328-495c-97f8-56083434bf05)
 
 - Select the correct **baud rate**: In the code, a baud rate of 115200 is set (Serial.begin(115200);). Therefore, the same baud rate must be set in the **Serial Monitor**:
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/5c468697-4008-485a-8600-c09853e34ad7)
 
 Before and while connecting the board to the computer **keep pressing the right button** on the board. Once the serial adapter is plugged in and the cable connected via USB stop pressing. Select the correct Port, now you can flash code via the Upload button in the Arduino IDE. Thenyou can use the serial monitor to see what’s happening.
 
@@ -129,6 +131,7 @@ To Restart the ESP32 after flashing code, press the left button.
     2.  Flash the “**erase_flash**” code via the Upload button in the Arduino IDE
 
     3.  Restart the board via pressing the left button and use the serial monitor to see if it worked:
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/51e137b6-90f9-4578-82f1-ba6d0c34f994)
 
 2.  Close the Arduino IDE and disconnect the board from the computer by unplugging the USB connection
 
@@ -145,6 +148,7 @@ To Restart the ESP32 after flashing code, press the left button.
 5.  Insert battery (flashing the code does not work when it is already installed before)
 
 6.  Restart the board via pressing the left button and use the serial monitor to see if it worked:
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/6b4cd9de-d5fd-49b4-9df8-dc2684ac3dd0)
 
 7.  Disconnect the serial adapter and put the board in the case
 
@@ -153,6 +157,7 @@ To Restart the ESP32 after flashing code, press the left button.
     1.  Make sure it is tight, so both cannot move -\> otherwise loss of power supply could occur.
 
     2.  Make sure the SD card adapter is not sticking out -\> if it sticks out It can block the case inside and it’s hard to get the inner case out again.
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/c49d6fcc-4786-460d-b417-5e7e38852075)
 
 9.  Insert the O-ring and screws
 
