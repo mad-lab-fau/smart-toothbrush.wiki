@@ -4,25 +4,23 @@
 
 ## Components needed to manufacture a smart toothbrush
 
-All components that are needed to manufacture a new smart toothbrush, e.g. electronics, the PCB boards, or the components for the cases, are listed in the following table:  
+All components that are needed to manufacture a smart toothbrush, e.g. electronics, the PCB boards, or the components for the cases, are listed in the following table:  
 **Hardware/ SmartToothbrush_ManufacturingComponents.xlsx**
 
 ## **PCB Design** 
 
 The design was created and updated with KiCad (<https://www.kicad.org/>). KiCad is open source and free of charge.  
-The current version of the PCB is version 2.0, which provides an improved positioning of the components, so that the manufacturing of new boards is much easier.  
-**Improvements of version 2.0:**
-- For each component there are pins on the board so that all components  can be directly soldered to the boards via pins, without having to use  cables
-- The improvements reduced the complexity and time needed to manufacture  new boards
-- The SD card can now be accessed directly on the front of the board
-- A mounting screw was added so that the PCB can be screwed to the inner  component, which provides a more stable position within the toothbrush. The latest design can be found in: *Hardware/PCB/{Smart Toothbrush
-Version 2.0_KiCad,* *Smart Toothbrush Version 2.0_Gerber_files.zip}*
+
+You can find the latest PCB design, version 2.0, in the following directories: **Hardware/PCB/{Smart Toothbrush**
+**Version 2.0_KiCad, Smart Toothbrush Version 2.0_Gerber_files.zip}**. The design is user-friendly, offering pins for each component on the board. This allows for direct soldering of components to the board via pins, simplifying the process and saving time. Additionally, a mounting screw ensures the board's stable position within the toothbrush. For added convenience, the micro SD card slot is easily accessible on the front of the board.
+
+
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d69c306c-3e8a-4375-8fb1-4a2417f8b266)
 
 ## **Ordering new PCBs**
-![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/c93a9ce7-ad7c-4034-9d83-bf522d1f4c31)
 
-To order new PCBs, we have made good experiences with Aisler (<https://aisler.net/>). If you use KiCad, you can install the AISLER Push for KiCad plugin[https://community.aisler.net/t/aisler-push-for-kicad/](https://community.aisler.net/t/aisler-push-for-kicad/88/1)) to directly push the PCB design from KiCad to Aisler.  Then you PCB design is automatically checked by Aisler to avoid basic design errors. To further speedup the soldering of the SMD components and the processor to the board it is also very beneficial to directly order a **stencil** for the PCB. The old stencil can still be used if the design of the SMD pads has not changed!
+To order new PCBs, we have made good experiences with Aisler (<https://aisler.net/>). If you use KiCad, you can install the AISLER Push for KiCad plugin [https://community.aisler.net/t/aisler-push-for-kicad/](https://community.aisler.net/t/aisler-push-for-kicad/88/1)) to directly push the PCB design from KiCad to Aisler.  Then you PCB design is automatically checked by Aisler to avoid basic design errors. For a more efficient soldering process of the SMD components and the processor to the board, it's highly recommended to order a corresponding **stencil** for precise application of the solder paste.![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/c93a9ce7-ad7c-4034-9d83-bf522d1f4c31)
+
 ## **Soldering the SMD components on the board** 
 If new PCBs are made, order a stencil with it to supply the solder paste on the pcb. Then it is possible to use a reflow oven (e.g the **T-962 Infrared Reflow Oven** of the MaD Lab) to solder all the SMD components and the ESP32 processor to the board.
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/79a8c763-0dc8-46dd-a381-8161d358a1db)
