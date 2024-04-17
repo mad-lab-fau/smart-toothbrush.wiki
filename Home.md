@@ -19,15 +19,29 @@ You can find the latest PCB design, version 2.0, in the following directories: *
 
 ## **Ordering new PCBs**
 
-To order new PCBs, we have made good experiences with Aisler (<https://aisler.net/>). If you use KiCad, you can install the AISLER Push for KiCad plugin [https://community.aisler.net/t/aisler-push-for-kicad/](https://community.aisler.net/t/aisler-push-for-kicad/88/1)) to directly push the PCB design from KiCad to Aisler.  Then you PCB design is automatically checked by Aisler to avoid basic design errors. For a more efficient soldering process of the SMD components and the processor to the board, it's highly recommended to order a corresponding **stencil** for precise application of the solder paste.![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/c93a9ce7-ad7c-4034-9d83-bf522d1f4c31)
+To order new PCBs, we have made good experiences with Aisler (<https://aisler.net/>). If you use KiCad, you can install the AISLER Push for KiCad plugin [https://community.aisler.net/t/aisler-push-for-kicad/](https://community.aisler.net/t/aisler-push-for-kicad/88/1)) to directly push the PCB design from KiCad to Aisler.  Then you PCB design is automatically checked by Aisler to avoid basic design errors. For a more efficient soldering process of the SMD components and the processor to the board, you can order a corresponding **stencil** for precise application of the solder paste.![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/c93a9ce7-ad7c-4034-9d83-bf522d1f4c31)
 
 ## **Soldering the SMD components on the board** 
-If new PCBs are made, order a stencil with it to supply the solder paste on the pcb. Then it is possible to use a reflow oven (e.g the **T-962 Infrared Reflow Oven** of the MaD Lab) to solder all the SMD components and the ESP32 processor to the board.
-![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/79a8c763-0dc8-46dd-a381-8161d358a1db)
+To solder the SMD components on the board, you can use either a Hot Air Soldering Station, a Soldering Station, or a Reflow Oven. 
+We used the T-962 Infrared Reflow Oven and solder paste with a melting point of 138℃. Place the stencil over the PCB and apply solder paste with a card such as credit card. After removing the stencil, solder paste should be evenly distributed over all contact surfaces. 
+Next, place the processor and the other SMD components on the board. 
 
-Place the stencil on the left side over the PCB and apply soldering paste with a card such as credit card. After removing the stencil, solder paste should be evenly distributed over all contact surfaces. Place the parts and put the PCB in the oven according to the diagram on the right side.
+|  |  |
+|---|---|
+| **R_EN** | Resistor, 0603, 10 kOhm |
+| **C_EN, C2** | Capacitor, 0805, 100nF |
+| **C1** | nothing |
 
-If you use the **T-962 Infrared Reflow Oven, then you can use wave 2, it worked quite well.**
+
+
+If you use a reflow oven, you should be careful that the buttons do not melt and deform due to the heat. For us, it was better to leave the buttons out and then solder them on manually later.
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/7298cfb2-41fd-4d72-929f-c582276bc6d8)
+Then, depending on your solder paste, choose a reflow curve. If you use the T-962 infrared reflow oven, then you can use wave 2.
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/ce1f283a-4c72-4712-a19f-e1630c9d2d36) 
+
+
+
 ## **Soldering all other components on the board** 
 
 First you must desolder the existing pin sockets from some components:
