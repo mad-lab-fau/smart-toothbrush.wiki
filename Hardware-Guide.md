@@ -3,7 +3,6 @@
 All components that are needed to manufacture a smart toothbrush, e.g. electronics, the PCB boards, or the components for the cases, are listed in the following table:  
 **Hardware/ SmartToothbrush_ManufacturingComponents.xlsx**
 
-# Building the 
 ## **PCB Design** 
 
 The design was created and updated with KiCad (<https://www.kicad.org/>). KiCad is open source and free of charge.  
