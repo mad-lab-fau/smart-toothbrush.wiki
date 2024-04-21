@@ -41,6 +41,31 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ## **Soldering all other components on the board** 
 
+- First, start with the buttons, flatten the legs and then cut out the legs as shown in the picture 
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/40e19b00-2569-4971-8fe6-dfdf2c332e3e)
+
+- Then solder the two buttons to the corresponding pads
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/756aa4a5-0b26-4aec-8a47-89f67013f966)
+
+- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 First you must desolder the existing pin sockets from some components:
 
 - **RTC** preparation: Desolder the battery and the pin socket of the  RTC:
@@ -48,7 +73,8 @@ First you must desolder the existing pin sockets from some components:
 - TODO: Document this with the new design!
 
 ## **Troubleshooting in the electronics** 
-Cold solder joints or other connections that have not been soldered correctly can be checked with a multimeter. Simply look at the circuit diagram and check the connections with a multimeter.
+- Cold solder joints or other connections that have not been soldered correctly can be checked with a multimeter. Simply look at the circuit diagram and check the connections with a multimeter.
+- Also check the connections from the pads of the PCB to the pads of the processor, as sometimes not all the pads of the processor have been soldered to the PCB with the solder paste. In this case, simply re-solder manually with solder and check for a connection. 
 
 ## **Editing the design of the case**
 
