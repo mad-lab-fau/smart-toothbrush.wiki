@@ -1,8 +1,9 @@
-## Components needed to manufacture a smart toothbrush
+# Components needed to manufacture a smart toothbrush
 
 All components that are needed to manufacture a smart toothbrush, e.g. electronics, the PCB boards, or the components for the cases, are listed in the following table:  
 **Hardware/ SmartToothbrush_ManufacturingComponents.xlsx**
 
+# Building the 
 ## **PCB Design** 
 
 The design was created and updated with KiCad (<https://www.kicad.org/>). KiCad is open source and free of charge.  
@@ -45,49 +46,61 @@ First you must desolder the existing pin sockets from some components:
 - **RTC** preparation: Desolder the battery and the pin socket of the  RTC:
 - **SD-card reader** preparation: Desolder the pin socket of the SD card Then solder all components on the PCB
 - TODO: Document this with the new design!
+
 ## **Troubleshooting in the electronics** 
-- TODO: frequent problems with the toothbrush and how to solve them!
-- Multimeter: Pictures how it could be used and how to solve problems
-  with it!
+Cold solder joints or other connections that have not been soldered correctly can be checked with a multimeter. Simply look at the circuit diagram and check the connections with a multimeter.
+
 ## **Editing the design of the case**
 
 - If you want to make changes to the case, you can use the Fusion-360  software (<https://www.autodesk.de/products/fusion-360>). There is a  free limited home-based, non-commercial personal edition or a student  license available.
 - Then export the changed files as **.stl files**.
-## **Printing the outer case**
-- Resin printing is necessary for the outer shell because it needs to be  fully disinfect able and hygienic. Only the resin print then leads to  a smooth surface of the outer case.
-- For the preparation of the files for printing you can use Chitubox, a  Resin 3D Printing Slicer software  (<https://www.chitubox.com/en/index>)
+## **Printing the cover and outer case**
+- Resin printing is necessary for the cover and outer shell because it needs to be  fully disinfect able and hygienic. Only the resin print then leads to  a smooth surface of the outer case.
+- For the preparation of the files for printing you can use Chitubox, a  Resin 3D Printing Slicer software  (<https://www.chitubox.com/en/index>). There is a basic free version of Chitubox available: CHITUBOX Basic is a free 3D printing software (slicer) that slices and converts 3D mesh files into printable files.
 - In the following we use an **ELEGOO Mars Resin 3D Printer**
 
 Use the Elegoo mars printer for the outer shell. Best results were achieved with the **Elegoo rapid Resin in white** (27€ 1Kg [Elegoo Rapid Resin on Amazon](https://www.amazon.de/ELEGOO-405nm-Rapid-Drucker-Photopolymer/dp/B07Z97BCSL/ref=sr_1_7?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=rapid%2Bresin&qid=1657532133&sr=8-7&th=1)).
 The settings are already in the respective SLA files.
 *(Hardware/CAD/SLA_Elegoo_Mars_Printer_files/{Cover_final_SLA_5covers.cbddlp,Shell_final_SLA_4shells.cbddlp}).* Make sure to stick to the orientation, because the surface in the back will be smoother this way. This is important for correct sealing with the O-ring.
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/8c0776e8-c750-48ac-a455-19a01a9244ed)
-
-The Cover can also be printed in SLA, make sure to be gently when removing it from the print plate, because it breaks easily.
 - **Important**: To avoid possible damage to the LCD screen of the  printer, always check that there is no leftover material on the bottom  of the display before the build plate is lowered. This is particularly important if printing is started a second time and there may be  support material at the bottom.
-> Steps to manufacture the shell and cover
+
+### Printing the cover 
 - Clean the build plate and the resin tank with isopropanol
 - Fill in the resin and start printing. Printing the cover takes around 20 minutes
+
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/23b48635-72f6-426f-b064-e4995240f2b3)
 
-- Then carefully remove the cover from the build plate
-- Then use the ELEGOO Mercury Wash Station to wash and clean the print.  2 to 3 minutes are enough. Otherwise, simply use a box filled with isopropanol.
+- Make sure to be gently when removing it from the print plate, because it breaks easily
+- Then use the ELEGOO Mercury Wash Station to wash and clean the print.  Two to three minutes are enough. Otherwise, simply use a box filled with isopropanol.
+
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/a600a2bf-69a8-4709-9de8-206d43d9bc4a)
 
-Next, wait until the model is dry and check that it is clean
--  Finally use an Elegoo  Mercury cure station. For us, **5 minutes** worked quite well. It´s  important to use the right curing time so that the print is solid but not porous and bridging.
+- Next, wait until the model is dry and check that it is clean
+- Finally use an Elegoo  Mercury cure station. For us, **5 minutes** worked quite well. It´s  important to use the right curing time so that the print is solid but not porous and bridging.
+
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/5182b4bd-5e21-4385-b8cc-02376b60915c)
 
 
-- Finally, you receive the final print:
+- Finally, you receive the following covers:
+
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/07a84639-8b78-4adc-9c98-d1b53ff152a6)
+
+### Printing the outer shell 
 - Printing the shell takes around 16 hours!
+
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2c68159e-c4f1-46bf-a8ef-769c42ed4212)
 
 - To ensure that there is enough resin in the printer, it is important  to check the fill level after approx. 5-6 hours and refill if  necessary. For us, topping up once after approx. 5-6 hours worked well, as we preferred to fill the tank to the top, even if in the end not all Resin was needed!
+- When refilling, we highly recommend to not stop the printing, but carefully filling the resin while printing to avoid any cracks and unnecessary edges. 
+
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/77ddfe1f-7816-4bf1-962b-5d600977b1c9)
 
-- When refilling, we highly recommend to not stop the printing, but carefully filling the resin while printing to avoid any to avoid cracks and unnecessary edges. Then again, an Eleoo Mercury cure station for 5 minutes worked quite well.
+- Then again, an Eleoo Mercury cure station for 5 minutes worked quite well.
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/5182b4bd-5e21-4385-b8cc-02376b60915c)
+- Result 
+
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/b76f51c0-94c9-49d0-b3bf-51cc6aefc0b6)
 
 ## **Printing the inner component**
