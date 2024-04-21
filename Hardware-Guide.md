@@ -64,9 +64,10 @@ The settings are already in the respective SLA files.
 *(Hardware/CAD/SLA_Elegoo_Mars_Printer_files/{Cover_final_SLA_5covers.cbddlp,Shell_final_SLA_4shells.cbddlp}).* Make sure to stick to the orientation, because the surface in the back will be smoother this way. This is important for correct sealing with the O-ring.
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/8c0776e8-c750-48ac-a455-19a01a9244ed)
 - **Important**: To avoid possible damage to the LCD screen of the  printer, always check that there is no leftover material on the bottom  of the display before the build plate is lowered. This is particularly important if printing is started a second time and there may be  support material at the bottom.
+- Before each print: Clean the build plate and the resin tank with isopropanol
+
 
 ### Printing the cover 
-- Clean the build plate and the resin tank with isopropanol
 - Fill in the resin and start printing. Printing the cover takes around 20 minutes
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/23b48635-72f6-426f-b064-e4995240f2b3)
@@ -79,8 +80,7 @@ The settings are already in the respective SLA files.
 - Next, wait until the model is dry and check that it is clean
 - Finally use an Elegoo  Mercury cure station. For us, **5 minutes** worked quite well. It´s  important to use the right curing time so that the print is solid but not porous and bridging.
 
-![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/5182b4bd-5e21-4385-b8cc-02376b60915c)
-
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d49b317d-de41-45af-8e61-118c8b056104)
 
 - Finally, you receive the following covers:
 
@@ -94,24 +94,29 @@ The settings are already in the respective SLA files.
 - To ensure that there is enough resin in the printer, it is important  to check the fill level after approx. 5-6 hours and refill if  necessary. For us, topping up once after approx. 5-6 hours worked well, as we preferred to fill the tank to the top, even if in the end not all Resin was needed!
 - When refilling, we highly recommend to not stop the printing, but carefully filling the resin while printing to avoid any cracks and unnecessary edges. 
 
-![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/77ddfe1f-7816-4bf1-962b-5d600977b1c9)
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/64a7f6ff-e627-4d2b-89c3-34302d89e5e1)
 
-- Then again, an Eleoo Mercury cure station for 5 minutes worked quite well.
+- Then again, an Eleoo Mercury cure station for **5 minutes** worked quite well.
 
-![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/5182b4bd-5e21-4385-b8cc-02376b60915c)
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/34f1a277-f458-42d2-82b1-8df13a535b56)
+
 - Result 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/b76f51c0-94c9-49d0-b3bf-51cc6aefc0b6)
 
 ## **Printing the inner component**
 
-The inner part is printed with the Ultimaker. To generate the files for the printing process, the Ultimaker Cura software can be used <https://ultimaker.com/software/ultimaker-cura/>
+- We printed the inner part is printed with the Ultimaker 3D printer. To generate the files for the printing process, the Ultimaker Cura software can be used <https://ultimaker.com/software/ultimaker-cura/>
+- In the following we use an Ultimaker 2+ 3D Printer and the Ultimaker Cura software
+- To print the inner component, Import the STL file and use the standard settings with a **layer height** of **0.06mm.** If the print fails, first check that you set the correct layer height! For us, a **layer height** of **0.06mm** worked quite well! Additionally, you can set the **Build Plate Adhesion** to **brim**, which worked quite well for us. 
 
-To print the inner component, Import the STL file and use the standard settings but adapt the **layer height** to **0.06mm.** If the print fails, first check that you set the correct layer height! For us, a **layer height** of **0.06mm** worked quite well! Additionally, you can change the **Build Plate Adhesion** to **Skirt**. Skirt only prints a line around the model but does not print a connection to the model, which saves filament.
-![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/36f97b6b-f111-40aa-9227-87c7468df42f)
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/4f3d6032-8bcf-4131-b53f-d493b9c37079)
 
-- **The filament pla white (1613)** worked well
-![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/bba019fa-c04a-4d3d-9825-5456d3c58773)
+- We used the filament **pla white (1613)** 
+- Printing each inner cover takes around two and a half hours.
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/0352cbd5-ef38-4e9d-a9cb-aa1ec62e8e89)
+
 
 ## **Assembling the toothbrush**
 
