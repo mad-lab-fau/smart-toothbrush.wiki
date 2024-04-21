@@ -47,9 +47,8 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 - Then solder the two buttons to the corresponding pads
 
-![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/756aa4a5-0b26-4aec-8a47-89f67013f966)
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/677e0cdb-f6b7-4532-82e6-4d2d03d21852)
 
-- 
 
 
 
