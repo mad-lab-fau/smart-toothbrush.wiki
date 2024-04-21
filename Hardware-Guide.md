@@ -61,7 +61,29 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/b632a416-2e65-4729-b379-c80bb4165fd2)
 
-- Then solder the IMU GY-LSM6DS3 to the PCB as follows
+- Then solder the IMU GY-LSM6DS3 to the PCB as follows on the back of the PCB 
+- Adapt the existing pin headers to accommodate configurations of 1 x 1 pin and 1 x 4 pins and then set the pins as shown in the table and in the pictures to connect the IMU to the PCB 
+
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/29644fea-36b8-4ba2-b622-ff518876e749)
+
+
+|      |     |
+|------|-----|
+|      | 3V3 |
+|      | GND |
+| INT1 | SCL |
+|      | SDA |
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/9a9e04b3-b06e-4d05-b7be-dfc52dca058e)
+
+- Then solder the pins on the front to the PCB and the pins on the back to the IMU 
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/8e3cf7ec-f5e5-4c66-97ac-f6d1d67291e2)
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/e32b5bdb-e6e0-4eee-a5f4-7e71f289c6ec)
+
+
 
 
 
