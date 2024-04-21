@@ -49,6 +49,22 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/677e0cdb-f6b7-4532-82e6-4d2d03d21852)
 
+- Next, position and solder the angled connector block with 5 pins on the board. It is required for the USB connection
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/5df34161-2586-4678-8c2b-04631ca84551)
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2685c174-d749-4f00-925b-adba853d1f0a)
+
+- Then take the resistor with 8.20 kOhm and solder it between the T3 and the GND connection on the front of the PCB and clip off the connection wires from the resistor
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d7260aa1-e38f-4db4-99b0-7a200814177c)
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/b632a416-2e65-4729-b379-c80bb4165fd2)
+
+- Then solder the IMU GY-LSM6DS3 to the PCB as follows
+
+
+
 
 
 
