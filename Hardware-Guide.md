@@ -82,6 +82,23 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/e32b5bdb-e6e0-4eee-a5f4-7e71f289c6ec)
 
+- Next solder the Real-Time-Clock-Modul (RTC), DS3231SN on the PCB 
+- Given RTC 
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/036261d7-aab1-4bef-b579-14181396c54f)
+- First desolder the yellow battery on the back and and remove the black pin socket 
+- To avoid damaging the RTC, remove the leg of each pin, e.g. with a side cutter, by simply cutting off one leg. Although this may seem unusual at first glance, we do not need to desolder the pins and solder new pins to the RTC using this method, as this can easily lead to a malfunction, e.g. due to a cold solder joint or destruction of the component
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/ea5d06c9-a284-413d-8f26-fc3b33be0d76)
+
+- Then position the RTC on the back of the board and use the available holes on the board to insert the legs of the RTC
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d58252aa-9335-45eb-bdaf-f097a6b6493b)
+
+- Then solder the legs of the RTC to the board on the front side 
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/6de0aa30-6300-4cd3-8eca-daa03c3854c7)
+
+## TODO: Picture available? 
 
 
 
@@ -102,11 +119,7 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 
 
-First you must desolder the existing pin sockets from some components:
 
-- **RTC** preparation: Desolder the battery and the pin socket of the  RTC:
-- **SD-card reader** preparation: Desolder the pin socket of the SD card Then solder all components on the PCB
-- TODO: Document this with the new design!
 
 ## **Troubleshooting in the electronics** 
 - Cold solder joints or other connections that have not been soldered correctly can be checked with a multimeter. Simply look at the circuit diagram and check the connections with a multimeter.
