@@ -5,7 +5,7 @@ All components that are needed to manufacture a smart toothbrush, e.g. electroni
 
 ## **PCB Design** 
 
-The design was created and updated with KiCad (<https://www.kicad.org/>). KiCad is open source and free of charge.  
+The design was created with KiCad (<https://www.kicad.org/>). KiCad is open source and free of charge.  
 
 You can find the latest PCB design, version 2.0, in the following directories: **Hardware/PCB/{Smart Toothbrush**
 **Version 2.0_KiCad, Smart Toothbrush Version 2.0_Gerber_files.zip}**. The design is user-friendly, offering pins for each component on the board. This allows for direct soldering of components to the board via pins, simplifying the process and saving time. Additionally, a mounting screw ensures the board's stable position within the toothbrush. For added convenience, the micro SD card slot is easily accessible on the front of the board.
