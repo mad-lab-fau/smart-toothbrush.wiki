@@ -1,5 +1,3 @@
-# Toothbrush – How to built
-
 ## Components needed to manufacture a smart toothbrush
 
 All components that are needed to manufacture a smart toothbrush, e.g. electronics, the PCB boards, or the components for the cases, are listed in the following table:  
