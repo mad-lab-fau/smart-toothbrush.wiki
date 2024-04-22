@@ -84,7 +84,9 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 - Next solder the Real-Time-Clock-Modul (RTC), DS3231SN on the PCB 
 - Given RTC 
+
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/036261d7-aab1-4bef-b579-14181396c54f)
+
 - First desolder the yellow battery on the back and and remove the black pin socket 
 - To avoid damaging the RTC, remove the leg of each pin, e.g. with a side cutter, by simply cutting off one leg. Although this may seem unusual at first glance, we do not need to desolder the pins and solder new pins to the RTC using this method, as this can easily lead to a malfunction, e.g. due to a cold solder joint or destruction of the component
 
@@ -196,7 +198,23 @@ The settings are already in the respective SLA files.
 
 
 ## **Assembling the toothbrush**
+- Take the Aronal toothbrush and cut off about 1.6 cm from the upper part of the toothbrush
+- You can use a simple hand saw and a file to remove any excess material so that the piece fits into the hole of the outer case of the toothbrush
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/0af3c304-9e66-4c19-8331-1580176adc72)
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/5e74f651-5ded-41fb-ada7-5442c082837b)
+
+- Use two-component glue to glue the piece into the hole of the outer case of the toothbrush
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2273e3da-90d9-42d4-8b31-d2d84593a614)
+
+- Use either two component or fast glue to secure the threads from the inside into the holes from the outer case (little bit tricky)
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d3cafd52-9960-4522-ad38-b9e700345dc5)
+
+
+
+
 
 - Use 2 component glue to connect the cover and the inner case together.
-- Use either 2 component or fast glue to secure the threads from the inside into the holes from the outer case (little bit tricky).
 - Cut off the first part of the ARONAL toothbrush and use two-component glue to secure it in the case.
