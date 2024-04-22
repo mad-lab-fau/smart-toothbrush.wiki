@@ -1,3 +1,4 @@
+# Arduino setup and instructions
 To Connect the board to the Arduino IDE:
 - Install the ESP32 board: Tools/Board/Board Manager 
 
@@ -20,27 +21,35 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 - Before and while connecting the board to the computer keep pressing the right button on the board. Once the serial adapter is plugged in and the cable connected via USB stop pressing. Select the correct Port, now you can flash code via the Upload button in the Arduino IDE. Then you can use the serial monitor to see what’s happening.
 - To Restart the ESP32 after flashing code, press the left button.
 
-- Important: Some of the Lsm6ds3 IMUs are a slightly different version. It’s not possible to see which one it is on the IMU. Within the code there is a serial print, telling which version it is. I treads out the “who am I “register. 106 is the LSM6ds3-c, 105 the LSM6ds3. Everything is working the same way except the TAP_CFG1 register, that must be set correctly! You must therefore manually comment/uncomment the correct lines in the “final sequence” code file!
+- Important: Some of the Lsm6ds3 IMUs are a slightly different version. It’s not possible to see which one it is on the IMU. Within the code there is a serial print, telling which version it is. It treads out the “who am I “register. 106 is the LSM6ds3-c, 105 the LSM6ds3. Everything is working the same way except the TAP_CFG1 register, that must be set correctly! You must therefore manually comment/uncomment the correct lines in the “**final sequence**” code file!
 
-**Steps before using the device:**
-- 1.	Flash the “erase_flash” code to reset the counter to 0
-a.	Before and while connecting the board to the computer keep pressing the right button on the board.
-b.	Flash the “erase_flash” code via the Upload button in the Arduino IDE
-c.	Restart the board via pressing the left button and use the serial monitor to see if it worked:
+# Setting up and starting the smart toothbrush 
+1.	Flash the “**erase_flash**” code to reset the counter to 0
+
+1a.	Before and while connecting the board to the computer keep pressing the right button on the board
+
+1b.	Flash the “**erase_flash**” code via the Upload button in the Arduino IDE
+
+1c.	Restart the board via pressing the left button and use the serial monitor to see if it worked:
+
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/dc97d49e-0b09-4e68-a625-925018783539)
 
 2.	Close the Arduino IDE and disconnect the board from the computer by unplugging the USB connection
 3.	Insert the micro-SD card
-4.	Flash the “final sequence” code to the board
-a.	Before and while connecting the board to the computer keep pressing the right button on the board.
-b.	Make sure the correct board is selected for the TAP_CFG1 register
-c.	Flash the “final sequence” code via the Upload button in the Arduino IDE
+4.	Flash the “**final_sequence**” code to the board
+
+4a.	Before and while connecting the board to the computer keep pressing the right button on the board.
+
+4b.	Make sure the correct version of the Lsm6ds3 IMU is selected for the TAP_CFG1 register. Set the register correctly. 
+
+4c.	Flash the “final sequence” code via the Upload button in the Arduino IDE
+
 5.	Insert battery (flashing the code does not work when it is already installed before)
 6.	Restart the board via pressing the left button and use the serial monitor to see if it worked:
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/cf59125a-06e3-45c4-90b7-dd85e8cc929e)
 
 7.	Disconnect the serial adapter and put the board in the case
-8.	Use tape to secure the battery in place. 
-9.      Insert screws to screw the inner and outer case together
+8.	Use tape to secure the battery in place
+9.	Insert screws to screw the inner and outer case together 
