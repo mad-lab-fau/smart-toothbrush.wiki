@@ -231,6 +231,11 @@ The settings are already in the respective SLA files.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/4f2317eb-8f2a-40fa-9bb9-3102bc35e826)
 
+- You can now insert the inner case into the outer case and secure it with the screws (M3, 16 mm). 
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/93b58a55-b97d-4459-b2ff-5a32bed514d5)
+
+
 
 
 
