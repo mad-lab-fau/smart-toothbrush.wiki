@@ -95,10 +95,12 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d58252aa-9335-45eb-bdaf-f097a6b6493b)
 
 - Then solder the legs of the RTC to the board on the front side 
+- The SD card board should be aligned parallel to the circuit board so that it fits well in the case later on 
 
-![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/6de0aa30-6300-4cd3-8eca-daa03c3854c7)
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/3bc9970e-71ba-425a-8c08-74346a39f7af)
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/098c196a-8778-4ca1-9248-47cbee0efde0)
 
-## TODO: Picture available? 
+- All components are then assembled on the board. 
 
 
 
