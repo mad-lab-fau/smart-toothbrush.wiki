@@ -22,6 +22,9 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 - To Restart the ESP32 after flashing code, press the left button.
 
 - Important: Some of the Lsm6ds3 IMUs are a slightly different version. It’s not possible to see which one it is on the IMU. Within the code there is a serial print, telling which version it is. It treads out the “who am I “register. 106 is the LSM6ds3-c, 105 the LSM6ds3. Everything is working the same way except the TAP_CFG1 register, that must be set correctly! You must therefore manually comment/uncomment the correct lines in the “**final sequence**” code file!
+- If you set up a toothbrush with IMU 106 (IMU LSM6ds3-c), you can ignore the warning,  "can't reach the sensor", as the toothbrush is working correctly. 
+
+
 
 # Setting up and starting the smart toothbrush 
 1.	Flash the “**erase_flash**” code to reset the counter to 0
