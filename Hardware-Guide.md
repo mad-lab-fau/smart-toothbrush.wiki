@@ -102,7 +102,9 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/3bc9970e-71ba-425a-8c08-74346a39f7af)
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/098c196a-8778-4ca1-9248-47cbee0efde0)
 
-- All components are then assembled on the board. 
+- Finally, use cables to connect the board with the battery contacts.  
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/1dab5c3b-b772-43de-b239-c1165bf5b3ee)
 
 
 
@@ -212,9 +214,25 @@ The settings are already in the respective SLA files.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d3cafd52-9960-4522-ad38-b9e700345dc5)
 
+- **Prepare the inner case**
+- Then use the thread and insert the thread into the hole
+- You can then use the screw to mount the board in the inner case
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/ac20aecc-43e9-4424-a346-cb2804537389)
+
+- Then glue the cover and the inner case together
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/b44c5920-11d9-4161-ac02-d9619590b3fe)
+
+- Place the O-ring on the cover as shown in the picture
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/68fa3478-84ec-41e0-932c-212fe631e2b5)
+
+- Now the case is complete
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/4f2317eb-8f2a-40fa-9bb9-3102bc35e826)
 
 
 
 
-- Use 2 component glue to connect the cover and the inner case together.
-- Cut off the first part of the ARONAL toothbrush and use two-component glue to secure it in the case.
+
+
