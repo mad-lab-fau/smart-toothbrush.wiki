@@ -1,7 +1,23 @@
 # Components needed to manufacture a smart toothbrush
+## Electronic components for assembling the board 
 
-All components that are needed to manufacture a smart toothbrush, e.g. electronics, the PCB boards, or the components for the cases, are listed in the following table:  
-**Hardware/ SmartToothbrush_ManufacturingComponents.xlsx**
+| Reference on the board | Notes | Footprint | Quantity | Shop Description | Shop Item No. | Costs per unit in EUR | Shop |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| U1 | ESP32-WROOM-32 Processor | ESP32-WROOM-32 | 1 | WIFI-SMD-Modul, ESP32-D0WD-V3, 4 MB SPI, 3,3 V, 18 x 25,5 x 3,1 | ESP32WROOM32E | 3.6 | Link |
+| RTC | Real-Time-Clock unit | PinSocket_1x05_P2.54mm_Vertical | 1 | Raspberry Pi - Real-Time-Clock-Modul (RTC), DS3231SN | RPI RTC CLOCK | 4.6 | Link |
+| USB | USB input pin socket of the board | PinSocket_1x05_P2.54mm_Vertical | 1 | Präzisionsbuchsenleiste, gewinkelt, RM 2,54, 20-polig | W+P 154-020-1 | 2.25 | Link |
+| R_EN | SMD Resistor, 10K | R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 1 | SMD-Widerstand, 0603, 10 kOhm, 100 mW, 1% | SMD-0603 10K | 0.02 | Link |
+| C_EN, C2 | SMD capacitors, 0.1uF | C_0805_2012Metric_Pad1.18x1.45mm_HandSolder | 2 | Vielschicht-Kerko, 100nF, 50V, 125°C | KEM X7R0805 100N | 0.03 | Link |
+| C1 | SMD capacitors, 10uF | C_0805_2012Metric_Pad1.18x1.45mm_HandSolder | 1 | Vielschicht-Kerko, 10µF, 10V, 85°C | KEM X5R0805 10U | 0.14 | Link |
+| T3, GND | through-hole resistor, 8.2K from T3 to GND | PinSocket_1x01_P2.54mm_Vertical, PinSocket_1x02_P2.54mm_Vertical | 1 | Widerstand, Metallschicht, 8,20 kOhm, 0207, 0,6 W, 1% | METALL 8,20K | 0.07 | Link |
+| SD_card | SD Breakout Board | PinSocket_1x06_P2.54mm_Vertical | 1 | Micro SD Breakout Board 3,3V 6Pin für SD/TF Karte Compatible with Arduino | CP09009 | 1.19 | Link |
+| SW_EN_btn, SW_Boot_btn | Buttons | SW_Push_1P1T_NO_6x6mm_H9.5mm | 1 | 10 Stk. 6x6x6mm DIP-4 mini Drucktaster Eingabetaster AC 250V DC 12V 50mA | ZB04002 | 1.19 | Link |
+| IMU | Sensor | PinSocket_1x04_P2.54mm_Vertical | 1 | GY-LSM6DS3 6-Wege-Modul | Stöße, Neigungen, Bewegungen, Taps, Schritte, Temperatur messen | 604811 | 2.58 | Link |
+
+
+## Further components for assembling the smart toothbrush  
+
+
 
 ## **PCB Design** 
 
