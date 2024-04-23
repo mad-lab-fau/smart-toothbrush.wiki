@@ -32,8 +32,8 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 - Please note that only the first five pins are used, so check the orientation of the converter! 
 - Then you can use the USB 2.0 A to Mini B cable to connect the board via the converter to the computer 
 
-![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/108151ff-a7dc-4f22-80c1-bf1a154e796f)
- 
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/053f7b56-1487-45d2-beac-b0f6a368a486) 
+
 1.	Flash the “**erase_flash**” code to reset the counter to 0
 
 1a.	Before and while connecting the board to the computer keep pressing the right button on the board
@@ -56,6 +56,10 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 4c.	Flash the “**final sequence**” code via the Upload button in the Arduino IDE
 
 5.	Insert battery (flashing the code does not work when it is already installed before)
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/a71f4006-b453-4cf5-b083-f2ce552193f6)
+
+
 6.	Restart the board via pressing the left button and use the serial monitor to see if it worked:
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/cf59125a-06e3-45c4-90b7-dd85e8cc929e)
