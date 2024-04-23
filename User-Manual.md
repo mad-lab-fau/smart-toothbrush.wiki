@@ -17,6 +17,8 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 - Select the correct baud rate: In the code, a baud rate of 115200 is set (Serial.begin(115200);). Therefore, the same baud rate must be set in the Serial Monitor:
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2ed30bab-b0ce-4fdc-b19c-05c461e62e0a)
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/108151ff-a7dc-4f22-80c1-bf1a154e796f)
+
 
 - Before and while connecting the board to the computer keep pressing the right button on the board. Once the serial adapter is plugged in and the cable connected via USB stop pressing. Select the correct Port, now you can flash code via the Upload button in the Arduino IDE. Then you can use the serial monitor to see what’s happening.
 - To Restart the ESP32 after flashing code, press the left button.
