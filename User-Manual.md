@@ -17,7 +17,6 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 - Select the correct baud rate: In the code, a baud rate of 115200 is set (Serial.begin(115200);). Therefore, the same baud rate must be set in the Serial Monitor:
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2ed30bab-b0ce-4fdc-b19c-05c461e62e0a)
-![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/108151ff-a7dc-4f22-80c1-bf1a154e796f)
 
 
 - Before and while connecting the board to the computer keep pressing the right button on the board. Once the serial adapter is plugged in and the cable connected via USB stop pressing. Select the correct Port, now you can flash code via the Upload button in the Arduino IDE. Then you can use the serial monitor to see what’s happening.
@@ -28,7 +27,12 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 
 
 
-# Setting up and starting the smart toothbrush 
+# Setting up and starting the smart toothbrush
+- Use the USB to TTL serial converter and and insert the pins of the converter into the socket of the board as shown in the image 
+- Then you can use the USB 2.0 A to Mini B cable to connect the board via the converter to the computer 
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/108151ff-a7dc-4f22-80c1-bf1a154e796f)
+ 
 1.	Flash the “**erase_flash**” code to reset the counter to 0
 
 1a.	Before and while connecting the board to the computer keep pressing the right button on the board
@@ -48,13 +52,13 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 
 4b.	Make sure the correct version of the Lsm6ds3 IMU is selected for the TAP_CFG1 register. Set the register correctly. 
 
-4c.	Flash the “final sequence” code via the Upload button in the Arduino IDE
+4c.	Flash the “**final sequence**” code via the Upload button in the Arduino IDE
 
 5.	Insert battery (flashing the code does not work when it is already installed before)
 6.	Restart the board via pressing the left button and use the serial monitor to see if it worked:
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/cf59125a-06e3-45c4-90b7-dd85e8cc929e)
 
-7.	Disconnect the serial adapter and put the board in the case
+7.	Disconnect the serial converter and put the board in the case
 8.	Use tape to secure the battery in place
 9.	Insert screws to screw the inner and outer case together 
