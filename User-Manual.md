@@ -57,8 +57,7 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 
 5.	Insert battery (flashing the code does not work when it is already installed before)
 
-![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/a71f4006-b453-4cf5-b083-f2ce552193f6)
-
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d9282c44-ebd1-4255-aebe-7b3944e9e649)
 
 6.	Restart the board via pressing the left button and use the serial monitor to see if it worked:
 
@@ -67,3 +66,6 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 7.	Disconnect the serial converter and put the board in the case
 8.	Use tape to secure the battery in place
 9.	Insert screws to screw the inner and outer case together 
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/c5b065ca-66d3-46cf-b371-197897ca764a)
+
