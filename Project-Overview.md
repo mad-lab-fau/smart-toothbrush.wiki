@@ -10,6 +10,7 @@ That´s how we build the smart toothbrush at the Machine Learning and Data Analy
 ## Smart Toothbrush Data
 
 The following data was recorded by the smart toothbrush:
+## File 1
 
 `0. Reset_boot, 1. Boot:`  
 `Recording started at:`  
@@ -19,11 +20,26 @@ The following data was recorded by the smart toothbrush:
 `0.02;-0.04;0.00;0.44;0.02;0.92`  
 `0.02;-0.04;-0.00;0.43;0.03;0.92`  
 `0.02;-0.04;0.00;0.43;0.04;0.92`  
-`0.01;-0.04;-0.00;0.44;0.03;0.92`  
-`0.02;-0.04;-0.00;0.43;0.03;0.92`  
+...
+## The processor goes into sleep mode 
+## File 2
+`1. Reset_boot, 2. Boot:`  
+`Recording started at:`  
+`8.4.2024 - 20:25,48`  
+`Gx;Gy;Gz;X;Y;Z`  
+`0.02;-0.04;0.00;0.44;0.02;0.92`  
+`0.02;-0.04;0.00;0.44;0.02;0.92`  
+`0.02;-0.04;-0.00;0.44;0.03;0.92`  
+`0.02;-0.03;0.00;0.44;0.03;0.92`  
+...  
+## The processor goes into sleep mode
+## File 3 
+`2. Reset_boot, 3. Boot:`  
+`Recording started at:`  
+`8.4.2024 - 20:26,16`  
+`Gx;Gy;Gz;X;Y;Z`  
 `0.02;-0.04;0.00;0.43;0.03;0.92`  
-`0.02;-0.04;0.00;0.43;0.03;0.91`  
-`0.02;-0.04;-0.00;0.44;0.03;0.91`  
-`0.02;-0.04;-0.00;0.43;0.03;0.92`  
-`0.02;-0.04;-0.00;0.43;0.03;0.92`  
-`0.01;-0.04;-0.00;0.44;0.03;0.91`
+`0.02;-0.04;0.00;0.43;0.03;0.92`  
+`0.02;-0.04;0.00;0.44;0.03;0.91`  
+`0.01;-0.04;0.00;0.44;0.03;0.92`  
+...  
