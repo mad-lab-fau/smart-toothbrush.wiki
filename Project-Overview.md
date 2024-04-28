@@ -8,8 +8,18 @@ That´s how we build the smart toothbrush at the Machine Learning and Data Analy
 # 
 
 ## Smart Toothbrush Data
+- Each text file begins with a header containing the **Reset_boot** and **Boot** counter
+- The current timestamp is then writtin in this format: **dd.mm.yyyy - HH:MM:ss**
+ 
 
-The following data was recorded by the smart toothbrush:
+The six **acceleration** and **gyroscope** values are written to the text file in the following order
+
+| Gx | Gx | Gy | Gz | X | Y | Z |
+|----|----|----|----|---|---|---|
+
+
+The following example data was recorded by the smart toothbrush:
+
 ## File 1
 
 `0. Reset_boot, 1. Boot:`  
