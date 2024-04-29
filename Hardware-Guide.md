@@ -12,7 +12,7 @@
 | T3, GND | through-hole resistor, 8.2K from T3 to GND | PinSocket_1x01_P2.54mm_Vertical, PinSocket_1x02_P2.54mm_Vertical | 1 | Widerstand, Metallschicht, 8,20 kOhm, 0207, 0,6 W, 1% | METALL 8,20K | 0.07 | [Link](https://www.reichelt.de/widerstand-metallschicht-8-20-kohm-0207-0-6-w-1--metall-8-20k-p11984.html?&nbc=1)|
 | SD_card | SD Breakout Board | PinSocket_1x06_P2.54mm_Vertical | 1 | Micro SD Breakout Board 3,3V 6Pin für SD/TF Karte Compatible with Arduino | CP09009 | 1.19 | [Link](https://eckstein-shop.de/MicroSDBreakoutBoardfC3BCrSD2FTFKartefC3BCrArduino32C3V6Pin) |
 | SW_EN_btn, SW_Boot_btn | Buttons | SW_Push_1P1T_NO_6x6mm_H9.5mm | 1 | 10 Stk. 6x6x6mm DIP-4 mini Drucktaster Eingabetaster AC 250V DC 12V 50mA | ZB04002 | 1.19 | [Link](https://eckstein-shop.de/10Stk6x6x6mmDIP-4miniDrucktasterEingabetasterAC250VDC12V50mA) |
-| IMU | Sensor | PinSocket_1x04_P2.54mm_Vertical | 1 | GY-LSM6DS3 6-Wege-Modul  Stöße, Neigungen, Bewegungen, Taps, Schritte, Temperatur messen | 604811 | 2.58 | [Link](https://www.christians-shop.de/GY-LSM6DS3-6-Wege-Modul-Stoesse-Neigungen-Bewegungen-Taps-Schritte-Temperatur-messen) |
+| IMU | Inertial Measurement Unit (IMU) | PinSocket_1x04_P2.54mm_Vertical | 1 | GY-LSM6DS3 6-Wege-Modul  Stöße, Neigungen, Bewegungen, Taps, Schritte, Temperatur messen | 604811 | 2.58 | [Link](https://www.christians-shop.de/GY-LSM6DS3-6-Wege-Modul-Stoesse-Neigungen-Bewegungen-Taps-Schritte-Temperatur-messen) |
 
 
 ## Further components for assembling the smart toothbrush  
