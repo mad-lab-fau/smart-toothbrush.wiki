@@ -1,10 +1,13 @@
 # Smart Toothbrush 
 
-![Screenshot (1005)](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/bf7a0bf4-2cda-4c47-9afb-319e9179d997)
+![Screenshot (1012)](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/bc510739-3f95-472e-a022-72fb5971a1a1)
+
 
 
 # Overview 
 The smart toothbrush is a custom microcontroller board that is built around an **ESP32 processor**. It contains an **Inertial Measurement Unit (IMU)** for tracking linear accelerations with an accelerometer and rotational velocities with a gyroscope. Additionally, a **Real-Time Clock (RTC)** unit is used for timekeeping. The data is written onto a **MircoSD card**. All these components are mounted on a Printed Circuit Board (PCB), providing a compact and efficient design. The electronics are protected from environmental influences by a customised outer case in the shape of a toothbrush. The result is a smart toothbrush with replaceable brushes that can be used for normal tooth brushing.
+
+Below we show how we use the smart toothbrush at FAU's [Machine Learning and Data Analytics Lab](https://www.mad.tf.fau.de/).  
 
 # Key Features & Advantages 
 -	The smart toothbrush does not differ significantly from a regular toothbrush in terms of handling and use
