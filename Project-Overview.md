@@ -12,11 +12,6 @@ In this project, we would like to introduce our smart toothbrush by explaining h
 - The current timestamp is then writtin in this format: **dd.mm.yyyy - HH:MM:ss**
  
 
-The six **acceleration** and **gyroscope** values are written to the text file in the following order
-
-| Gx | Gx | Gy | Gz | X | Y | Z |
-|----|----|----|----|---|---|---|
-
 
 The following example data was recorded by the smart toothbrush:
 
