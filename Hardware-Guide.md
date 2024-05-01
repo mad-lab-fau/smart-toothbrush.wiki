@@ -1,5 +1,5 @@
 # Components needed to manufacture a smart toothbrush
-## Electronic components for assembling the board 
+## Electronic components for assembling the PCB
 
 | Reference on the board | Notes | Footprint | Quantity | Shop Description | Shop Item No. | Costs per unit in EUR | Shop |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ You can find the latest PCB design, version 2.0, in the following directories: *
 
 ## **Ordering new PCBs**
 
-To order new PCBs, we have made good experiences with Aisler (<https://aisler.net/>). If you use KiCad, you can install the AISLER Push for KiCad plugin [https://community.aisler.net/t/aisler-push-for-kicad/](https://community.aisler.net/t/aisler-push-for-kicad/88/1)) to directly push the PCB design from KiCad to Aisler.  Then you PCB design is automatically checked by Aisler to avoid basic design errors. For a more efficient soldering process of the SMD components and the processor to the board, you can order a corresponding **stencil** for precise application of the solder paste.![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/c93a9ce7-ad7c-4034-9d83-bf522d1f4c31)
+To order new PCBs, we have made good experiences with Aisler (<https://aisler.net/>). If you use KiCad, you can install the AISLER Push for KiCad plugin [https://community.aisler.net/t/aisler-push-for-kicad/](https://community.aisler.net/t/aisler-push-for-kicad/88/1)) to directly push the PCB design from KiCad to Aisler.  Then, your PCB design is automatically checked by Aisler to avoid basic design errors. For a more efficient soldering process of the SMD components and the processor to the board, you can order a corresponding **stencil** for precise application of the solder paste.![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/c93a9ce7-ad7c-4034-9d83-bf522d1f4c31)
 
 ## **Soldering the SMD components on the board** 
 To solder the SMD components on the board, you can use either a Hot Air Soldering Station, a Soldering Station, or a Reflow Oven. 
@@ -123,7 +123,7 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/036261d7-aab1-4bef-b579-14181396c54f)
 
-- First desolder the yellow battery on the back and and remove the black pin socket 
+- First desolder the yellow battery on the back and remove the black pin socket 
 - To avoid damaging the RTC, remove the leg of each pin, e.g. with a side cutter, by simply cutting off one leg. Although this may seem unusual at first glance, we do not need to desolder the pins and solder new pins to the RTC using this method, as this can easily lead to a malfunction, e.g. due to a cold solder joint or destruction of the component
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/ea5d06c9-a284-413d-8f26-fc3b33be0d76)
@@ -143,26 +143,6 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/1dab5c3b-b772-43de-b239-c1165bf5b3ee)
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## **Troubleshooting in the electronics** 
 - Cold solder joints or other connections that have not been soldered correctly can be checked with a multimeter. Simply look at the circuit diagram and check the connections with a multimeter.
 - Also check the connections from the pads of the PCB to the pads of the processor, as sometimes not all the pads of the processor have been soldered to the PCB with the solder paste. In this case, simply re-solder manually with solder and check for a connection. 
@@ -173,7 +153,7 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 - Then export the changed files as **.stl files**.
 ## **Printing the cover and outer case**
 - Resin printing is necessary for the cover and outer shell because it needs to be  fully disinfect able and hygienic. Only the resin print then leads to  a smooth surface of the outer case.
-- For the preparation of the files for printing you can use Chitubox, a  Resin 3D Printing Slicer software  (<https://www.chitubox.com/en/index>). There is a basic free version of Chitubox available: CHITUBOX Basic is a free 3D printing software (slicer) that slices and converts 3D mesh files into printable files.
+- For the preparation of the files for printing, you can use Chitubox, a  Resin 3D Printing Slicer software  (<https://www.chitubox.com/en/index>). There is a basic free version of Chitubox available: CHITUBOX Basic is a free 3D printing software (slicer) that slices and converts 3D mesh files into printable files.
 - In the following we use an **ELEGOO Mars Resin 3D Printer**
 
 Use the Elegoo mars printer for the outer shell. Best results were achieved with the **Elegoo rapid Resin in white** (27€ 1Kg [Elegoo Rapid Resin on Amazon](https://www.amazon.de/ELEGOO-405nm-Rapid-Drucker-Photopolymer/dp/B07Z97BCSL/ref=sr_1_7?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=rapid%2Bresin&qid=1657532133&sr=8-7&th=1)).
@@ -224,7 +204,7 @@ The settings are already in the respective SLA files.
 ## **Printing the inner component**
 
 - We printed the inner part is printed with the Ultimaker 3D printer. To generate the files for the printing process, the Ultimaker Cura software can be used <https://ultimaker.com/software/ultimaker-cura/>
-- In the following we use an Ultimaker 2+ 3D Printer and the Ultimaker Cura software
+- In the following, we use an Ultimaker 2+ 3D Printer and the Ultimaker Cura software
 - To print the inner component, Import the STL file and use the standard settings with a **layer height** of **0.06mm.** If the print fails, first check that you set the correct layer height! For us, a **layer height** of **0.06mm** worked quite well! Additionally, you can set the **Build Plate Adhesion** to **brim**, which worked quite well for us. 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/4f3d6032-8bcf-4131-b53f-d493b9c37079)
