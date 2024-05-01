@@ -23,7 +23,7 @@ The advantage of measuring your brushing behavior with the smart toothbrush is t
 
 # Recorded Data Overview
 
-The recorded data is written into a text files which are permanently saved on the Micro SD card. Each text file contains the current timestamp in the format: **dd.mm.yyyy - HH:MM,ss** and the data of the Inertial Measurement Unit (IMU). The IMU contains a 3-axis digital accelerometer and 3-axis digital gyroscope. The accelerometer detects linear accelerations and the gyroscope detects rotational velocities. The accelerometer readings are **X**, **Y** and **Z** and the gyroscope readings are **Gx**, **Gy** and **Gz**. 
+The recorded data is written into text files which are permanently saved on the Micro SD card. Each text file contains the current timestamp in the format: **dd.mm.yyyy - HH:MM,ss** and the data of the Inertial Measurement Unit (IMU). The IMU contains a 3-axis digital accelerometer and 3-axis digital gyroscope. The accelerometer detects linear accelerations and the gyroscope detects rotational velocities. The accelerometer readings are **X**, **Y** and **Z** and the gyroscope readings are **Gx**, **Gy** and **Gz**. 
 
 ![Screenshot (1019)](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/e9be2f7b-1b1b-4a98-abeb-f378222df6e9)
 
