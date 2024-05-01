@@ -80,7 +80,7 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/40e19b00-2569-4971-8fe6-dfdf2c332e3e)
 
-- Then solder the two buttons to the corresponding pads
+- Then, solder the two buttons to the corresponding pads
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/677e0cdb-f6b7-4532-82e6-4d2d03d21852)
 
@@ -90,13 +90,13 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2685c174-d749-4f00-925b-adba853d1f0a)
 
-- Then take the resistor with 8.20 kOhm and solder it between the T3 and the GND connection on the front of the PCB and clip off the connection wires from the resistor
+- Then,  take the resistor with 8.20 kOhm and solder it between the T3 and the GND connection on the front of the PCB and clip off the connection wires from the resistor
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d7260aa1-e38f-4db4-99b0-7a200814177c)
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/b632a416-2e65-4729-b379-c80bb4165fd2)
 
-- Then solder the IMU GY-LSM6DS3 to the PCB as follows on the back of the PCB 
+- Then, solder the IMU GY-LSM6DS3 to the PCB as follows on the back of the PCB 
 - Adapt the existing pin headers to accommodate configurations of 1 x 1 pin and 1 x 4 pins and then set the pins as shown in the table and in the pictures to connect the IMU to the PCB 
 
 
@@ -112,19 +112,19 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/9a9e04b3-b06e-4d05-b7be-dfc52dca058e)
 
-- Then solder the pins on the front to the PCB and the pins on the back to the IMU 
+- Then, solder the pins on the front to the PCB and the pins on the back to the IMU 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/8e3cf7ec-f5e5-4c66-97ac-f6d1d67291e2)
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/e32b5bdb-e6e0-4eee-a5f4-7e71f289c6ec)
 
-- Next solder the Real-Time-Clock-Modul (RTC), DS3231SN on the PCB 
+- Next, solder the Real-Time-Clock-Module (RTC), DS3231SN on the PCB 
 - Given RTC 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/036261d7-aab1-4bef-b579-14181396c54f)
 
-- First desolder the yellow battery on the back and remove the black pin socket 
-- To avoid damaging the RTC, remove the leg of each pin, e.g. with a side cutter, by simply cutting off one leg. Although this may seem unusual at first glance, we do not need to desolder the pins and solder new pins to the RTC using this method, as this can easily lead to a malfunction, e.g. due to a cold solder joint or destruction of the component
+- First, desolder the yellow battery on the back and remove the black pin socket 
+- To avoid damaging the RTC, remove the leg of each pin, e.g., with a side cutter, by simply cutting off one leg. Although this may seem unusual at first glance, we do not need to desolder the pins and solder new pins to the RTC using this method, as this can easily lead to a malfunction, e.g., due to a cold solder joint or destruction of the component
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/ea5d06c9-a284-413d-8f26-fc3b33be0d76)
 
@@ -133,7 +133,7 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d58252aa-9335-45eb-bdaf-f097a6b6493b)
 
 - Then solder the legs of the RTC to the board on the front side 
-- The SD card board should be aligned parallel to the circuit board so that it fits well in the case later on 
+- The SD card board should be aligned parallell to the circuit board so that it fits well in the case later on 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/3bc9970e-71ba-425a-8c08-74346a39f7af)
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/098c196a-8778-4ca1-9248-47cbee0efde0)
@@ -145,20 +145,19 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ## **Troubleshooting in the electronics** 
 - Cold solder joints or other connections that have not been soldered correctly can be checked with a multimeter. Simply look at the circuit diagram and check the connections with a multimeter.
-- Also check the connections from the pads of the PCB to the pads of the processor, as sometimes not all the pads of the processor have been soldered to the PCB with the solder paste. In this case, simply re-solder manually with solder and check for a connection. 
+- Also check the connections from the pads of the PCB to the pads of the processor, as sometimes not all the pads of the processor are soldered to the PCB with the solder paste. In this case, simply re-solder manually with solder and check for a connection. 
 
 ## **Editing the design of the case**
 
 - If you want to make changes to the case, you can use the Fusion-360  software (<https://www.autodesk.de/products/fusion-360>). There is a  free limited home-based, non-commercial personal edition or a student  license available.
 - Then export the changed files as **.stl files**.
 ## **Printing the cover and outer case**
-- Resin printing is necessary for the cover and outer shell because it needs to be  fully disinfect able and hygienic. Only the resin print then leads to  a smooth surface of the outer case.
+- Resin printing is necessary for the cover and outer shell because it needs to be  fully disinfectable and hygienic. Only the resin print then leads to  a smooth surface of the outer case.
 - For the preparation of the files for printing, you can use Chitubox, a  Resin 3D Printing Slicer software  (<https://www.chitubox.com/en/index>). There is a basic free version of Chitubox available: CHITUBOX Basic is a free 3D printing software (slicer) that slices and converts 3D mesh files into printable files.
 - In the following we use an **ELEGOO Mars Resin 3D Printer**
 
 Use the Elegoo mars printer for the outer shell. Best results were achieved with the **Elegoo rapid Resin in white** (27€ 1Kg [Elegoo Rapid Resin on Amazon](https://www.amazon.de/ELEGOO-405nm-Rapid-Drucker-Photopolymer/dp/B07Z97BCSL/ref=sr_1_7?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=rapid%2Bresin&qid=1657532133&sr=8-7&th=1)).
-The settings are already in the respective SLA files.
-*(Hardware/CAD/SLA_Elegoo_Mars_Printer_files/{Cover_final_SLA_5covers.cbddlp,Shell_final_SLA_4shells.cbddlp}).* Make sure to stick to the orientation, because the surface in the back will be smoother this way. This is important for correct sealing with the O-ring.
+ Make sure to stick to the orientation, because the surface in the back will be smoother this way. This is important for correct sealing with the O-ring.
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/8c0776e8-c750-48ac-a455-19a01a9244ed)
 - **Important**: To avoid possible damage to the LCD screen of the  printer, always check that there is no leftover material on the bottom  of the display before the build plate is lowered. This is particularly important if printing is started a second time and there may be  support material at the bottom.
 - Before each print: Clean the build plate and the resin tank with isopropanol
@@ -169,7 +168,7 @@ The settings are already in the respective SLA files.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/23b48635-72f6-426f-b064-e4995240f2b3)
 
-- Make sure to be gently when removing it from the print plate, because it breaks easily
+- Make sure to be gentle when removing it from the print plate, because it breaks easily
 - Then use the ELEGOO Mercury Wash Station to wash and clean the print.  Two to three minutes are enough. Otherwise, simply use a box filled with isopropanol.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/a600a2bf-69a8-4709-9de8-206d43d9bc4a)
