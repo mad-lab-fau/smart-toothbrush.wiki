@@ -156,7 +156,7 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 - For the preparation of the files for printing, you can use Chitubox, a  Resin 3D Printing Slicer software  (<https://www.chitubox.com/en/index>). There is a basic free version of Chitubox available: CHITUBOX Basic is a free 3D printing software (slicer) that slices and converts 3D mesh files into printable files.
 - In the following we use an **ELEGOO Mars Resin 3D Printer**
 
-Use the Elegoo mars printer for the outer shell. Best results were achieved with the **Elegoo rapid Resin in white** (27€ 1Kg [Elegoo Rapid Resin on Amazon](https://www.amazon.de/ELEGOO-405nm-Rapid-Drucker-Photopolymer/dp/B07Z97BCSL/ref=sr_1_7?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=rapid%2Bresin&qid=1657532133&sr=8-7&th=1)).
+Use the Elegoo Mars printer for the outer shell. Best results were achieved with the **Elegoo rapid Resin in white** (27€ 1Kg [Elegoo Rapid Resin on Amazon](https://www.amazon.de/ELEGOO-405nm-Rapid-Drucker-Photopolymer/dp/B07Z97BCSL/ref=sr_1_7?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=rapid%2Bresin&qid=1657532133&sr=8-7&th=1)).
  Make sure to stick to the orientation, because the surface in the back will be smoother this way. This is important for correct sealing with the O-ring.
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/8c0776e8-c750-48ac-a455-19a01a9244ed)
 - **Important**: To avoid possible damage to the LCD screen of the  printer, always check that there is no leftover material on the bottom  of the display before the build plate is lowered. This is particularly important if printing is started a second time and there may be  support material at the bottom.
@@ -187,12 +187,12 @@ Use the Elegoo mars printer for the outer shell. Best results were achieved with
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2c68159e-c4f1-46bf-a8ef-769c42ed4212)
 
-- To ensure that there is enough resin in the printer, it is important  to check the fill level after approx. 5-6 hours and refill if  necessary. For us, topping up once after approx. 5-6 hours worked well, as we preferred to fill the tank to the top, even if in the end not all Resin was needed!
+- To ensure that there is enough resin in the printer, it is important  to check the fill level after approx. 5-6 hours and refill if  necessary. For us, topping up once after approx. 5-6 hours worked well, as we preferred to fill the tank to the top, even if in the end not all resin was needed!
 - When refilling, we highly recommend to not stop the printing, but carefully filling the resin while printing to avoid any cracks and unnecessary edges. 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/64a7f6ff-e627-4d2b-89c3-34302d89e5e1)
 
-- Then again, an Eleoo Mercury cure station for **5 minutes** worked quite well.
+- Then again, an Elegoo Mercury cure station for **5 minutes** worked quite well.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/34f1a277-f458-42d2-82b1-8df13a535b56)
 
@@ -202,8 +202,8 @@ Use the Elegoo mars printer for the outer shell. Best results were achieved with
 
 ## **Printing the inner component**
 
-- We printed the inner part is printed with the Ultimaker 3D printer. To generate the files for the printing process, the Ultimaker Cura software can be used <https://ultimaker.com/software/ultimaker-cura/>
-- In the following, we use an Ultimaker 2+ 3D Printer and the Ultimaker Cura software
+- We printed the inner part with the Ultimaker 3D printer. To generate the files for the printing process, the Ultimaker Cura software can be used <https://ultimaker.com/software/ultimaker-cura/>
+- Next, we use an Ultimaker 2+ 3D Printer and the Ultimaker Cura software
 - To print the inner component, Import the STL file and use the standard settings with a **layer height** of **0.06mm.** If the print fails, first check that you set the correct layer height! For us, a **layer height** of **0.06mm** worked quite well! Additionally, you can set the **Build Plate Adhesion** to **brim**, which worked quite well for us. 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/4f3d6032-8bcf-4131-b53f-d493b9c37079)
@@ -225,13 +225,14 @@ Use the Elegoo mars printer for the outer shell. Best results were achieved with
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2273e3da-90d9-42d4-8b31-d2d84593a614)
 
-- Use either two component or fast glue to secure the threads from the inside into the holes from the outer case (little bit tricky)
+- Use either two-component or fast-drying glue to secure the threads from the inside into the holes of the outer case (this can be a bit tricky).
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d3cafd52-9960-4522-ad38-b9e700345dc5)
 
 - **Prepare the inner case**
-- Then use the thread and insert the thread into the hole
-- You can then use the screw to mount the board in the inner case
+- Then take the thread and insert it into the hole
+- Next, use the screw to mount the board in the inner case.
+
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/ac20aecc-43e9-4424-a346-cb2804537389)
 
 - Then glue the cover and the inner case together
