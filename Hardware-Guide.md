@@ -15,7 +15,7 @@
 | IMU | Inertial Measurement Unit (IMU) | PinSocket_1x04_P2.54mm_Vertical | 1 | GY-LSM6DS3 6-Wege-Modul  Stöße, Neigungen, Bewegungen, Taps, Schritte, Temperatur messen | 604811 | 2.58 | [Link](https://www.christians-shop.de/GY-LSM6DS3-6-Wege-Modul-Stoesse-Neigungen-Bewegungen-Taps-Schritte-Temperatur-messen) |
 
 
-## Further components for assembling the smart toothbrush  
+## Additional components for assembling the smart toothbrush  
 
 | **Notes** | **Quantity** | **Shop Description** | **Shop Item No.** | **Costs per unit in EUR** | **Shop** |
 | --- | --- | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ You can find the latest PCB design, version 2.0, in the following directories: *
 
 ## **Ordering new PCBs**
 
-To order new PCBs, we have made good experiences with Aisler (<https://aisler.net/>). If you use KiCad, you can install the AISLER Push for KiCad plugin [https://community.aisler.net/t/aisler-push-for-kicad/](https://community.aisler.net/t/aisler-push-for-kicad/88/1)) to directly push the PCB design from KiCad to Aisler.  Then, your PCB design is automatically checked by Aisler to avoid basic design errors. For a more efficient soldering process of the SMD components and the processor to the board, you can order a corresponding **stencil** for precise application of the solder paste.![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/c93a9ce7-ad7c-4034-9d83-bf522d1f4c31)
+To order new PCBs, we have had good experiences with Aisler (<https://aisler.net/>). If you use KiCad, you can install the AISLER Push for KiCad plugin [https://community.aisler.net/t/aisler-push-for-kicad/](https://community.aisler.net/t/aisler-push-for-kicad/88/1)) to directly push the PCB design from KiCad to Aisler.  Then, your PCB design is automatically checked by Aisler to avoid basic design errors. For a more efficient soldering process of the SMD components and the processor to the board, you can order a corresponding **stencil** for precise application of the solder paste.![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/c93a9ce7-ad7c-4034-9d83-bf522d1f4c31)
 
 ## **Soldering the SMD components on the board** 
 To solder the SMD components on the board, you can use either a Hot Air Soldering Station, a Soldering Station, or a Reflow Oven. 
