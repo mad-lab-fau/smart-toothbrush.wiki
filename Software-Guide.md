@@ -1,4 +1,4 @@
-# Sequence diagram of the code of the smart toothbrush 
+# Sequence Diagram of the Code of the Smart Toothbrush 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/ccfd58aa-b9e9-4151-91bc-18b9b3b81536)
 
