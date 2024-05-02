@@ -187,7 +187,7 @@ We used the following print settings:
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/8c0776e8-c750-48ac-a455-19a01a9244ed)
 
  Make sure to stick to the orientation, because the surface in the back will be smoother this way. This is important for correct sealing with the O-ring.
-- **Important**: To avoid possible damage to the LCD screen of the  printer, always check that there is no leftover material on the bottom  of the display before the build plate is lowered. This is particularly important if printing is started a second time and there may be  support material at the bottom.
+- To avoid possible damage to the LCD screen of the  printer, always check that there is no leftover material on the bottom  of the display before the build plate is lowered. This is particularly important if printing is started a second time and there may be  support material at the bottom.
 - Before each print: Clean the build plate and the resin tank with isopropanol.
 
 
