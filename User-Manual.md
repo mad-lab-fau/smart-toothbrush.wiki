@@ -1,5 +1,5 @@
 # Arduino Setup and Instructions
-- Download and install the Arduino IDE (https://www.arduino.cc/en/software) on your PC.
+- Download and install the Arduino IDE (https://www.arduino.cc/en/software) on your computer.
  
 To connect the board to the Arduino IDE:
 - Install the ESP32 board: Tools/Board/Board Manager:  
