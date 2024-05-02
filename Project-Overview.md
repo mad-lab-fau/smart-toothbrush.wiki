@@ -13,17 +13,17 @@ Below we show how we use the smart toothbrush at FAU's [Machine Learning and Dat
 -	The smart toothbrush does not differ significantly from a regular toothbrush in terms of handling and use
 -	The outer case is waterproof and fully disinfectable
 -	The measurements are taken automatically without any active intervention by the user
--	Low manufacturing costs due to standard components and low operating costs due to toothbrush with replaceable heads
+-	Low manufacturing costs thanks to standard components and low operating costs thanks to toothbrush with replaceable heads
 -	Simple manufacturing and use of the toothbrush - no prior knowledge required, a documentation is available
 -	Energy-efficient: Enables long battery operation
 -	IMU data in research quality with a special focus on constant sampling rates without data loss
 
 # Project Background & Concept 
-The advantage of measuring your brushing behavior with the smart toothbrush is that you obtain objectively measurable parameters. In addition, the person's normal toothbrushing behavior or routines are only slightly altered, and the smart toothbrush can therefore be seamlessly integrated into a person's life without any major effort or change to their daily routine. A data analysis can then be used to check e.g. the correlation of the data with the person's overall health.
+The advantage of measuring brushing behavior with the smart toothbrush is that you receive objectively measurable parameters. In addition, the person's normal toothbrushing behavior or routines are only slightly altered, and the smart toothbrush can therefore be seamlessly integrated into a person's life without any major effort or change to their daily routine. A data analysis can then be used to check e.g. the correlation of the data with the person's overall health.
 
 # Recorded Data Overview
 
-The recorded data is written into text files which are permanently saved on the Micro SD card. Each text file contains the current timestamp in the format: **dd.mm.yyyy - HH:MM,ss** and the data of the Inertial Measurement Unit (IMU). The IMU contains a 3-axis digital accelerometer and 3-axis digital gyroscope. The accelerometer detects linear accelerations and the gyroscope detects rotational velocities. The accelerometer readings are **X**, **Y** and **Z** and the gyroscope readings are **Gx**, **Gy** and **Gz**. 
+The recorded data is written into text files which are permanently saved on the MicroSD card. Each text file contains the current timestamp in the format: **dd.mm.yyyy - HH:MM,ss** and the data of the Inertial Measurement Unit (IMU). The IMU contains a 3-axis digital accelerometer and 3-axis digital gyroscope. The accelerometer detects linear accelerations and the gyroscope detects rotational velocities. The accelerometer readings are **X**, **Y** and **Z** and the gyroscope readings are **Gx**, **Gy** and **Gz**. 
 
 ![Screenshot (1019)](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/e9be2f7b-1b1b-4a98-abeb-f378222df6e9)
 
