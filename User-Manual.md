@@ -6,8 +6,7 @@ To connect the board to the Arduino IDE:
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2b22f1e2-b7e2-4ba9-b206-706069eaf681)
 
-- Install all other required libraries: 
-Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Breakout 
+- Install all other required libraries via the Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Breakout 
 - Select the Board: Tools/Board/Board: “ESP32 Dev Module"/esp32/ESP32 Dev Module
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/bd422cba-bc85-49ad-9e7d-16007a86870a)
@@ -24,7 +23,7 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 - Before and while connecting the board to the computer, keep pressing the right button on the board. Once the serial adapter is plugged in and the cable connected via USB stop pressing. Select the correct Port, now you can flash code via the Upload button in the Arduino IDE. Then you can use the serial monitor to see what’s happening.
 - To Restart the ESP32 after flashing code, press the left button.
 
-- Important: Some of the Lsm6ds3 IMUs are a slightly different version. It’s not possible to see which one it is on the IMU. Within the code there is a serial print, telling which version it is. It reads out the “who am I “register. 106 is the LSM6ds3-c, 105 the LSM6ds3. Everything is working the same way except the TAP_CFG1 register, that must be set correctly! You must therefore manually comment/uncomment the correct lines in the “**final sequence**” code file!
+- Important: Some of the Lsm6ds3 IMUs are a slightly different version. It’s not possible to see which one it is on the IMU. Within the code there is a serial print, telling which version it is. It reads out the “who am I “register. 106 is the LSM6ds3-c, 105 the LSM6ds3. Everything is working the same way except the TAP_CFG1 register, that must be set correctly! You must therefore manually comment/uncomment the correct lines in the “**final_sequence**” code file!
 - If you set up a toothbrush with IMU 106 (IMU LSM6ds3-c), you can ignore the warning,  "can't reach the sensor", as the toothbrush is working correctly. 
 
 
@@ -55,7 +54,7 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 
 4b.	Make sure the correct version of the Lsm6ds3 IMU is selected for the TAP_CFG1 register. Set the register correctly. 
 
-4c.	Flash the “**final sequence**” code via the Upload button in the Arduino IDE
+4c.	Flash the “**final_sequence**” code via the Upload button in the Arduino IDE
 
 5.	Insert battery (flashing the code does not work if the battery was installed prior to flashing the code)
 
@@ -67,7 +66,7 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 
 7.	Disconnect the serial converter and put the board in the case
 8.	Use tape to secure the battery in place
-9.	Insert screws to screw the inner and outer case together 
+9.	Insert screws to screw the inner and outer shell together 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/c5b065ca-66d3-46cf-b371-197897ca764a)
 
