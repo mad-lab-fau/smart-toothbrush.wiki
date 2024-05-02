@@ -1,7 +1,7 @@
 # Components Needed to Manufacture a Smart Toothbrush
 ## Electronic Components for Assembling the PCB
 
-| Reference on the board | Notes | Footprint | Quantity | Shop Description | Shop Item No. | Costs per unit in EUR | Shop |
+| Reference on the Board | Notes | Footprint | Quantity | Shop Description | Shop Item No. | Costs per Unit in EUR | Shop |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | U1 | ESP32-WROOM-32 Processor | ESP32-WROOM-32 | 1 | WIFI-SMD-Modul, ESP32-D0WD-V3, 4 MB SPI, 3,3 V, 18 x 25,5 x 3,1 | ESP32WROOM32E | 3.6 | [Link](https://www.reichelt.de/wifi-smd-modul-esp32-d0wd-v3-4-mb-spi-3-3-v-18-x-25-5-x-3-1-esp32wroom32e-p300024.html?&nbc=1) |
 | RTC | Real-Time-Clock unit | PinSocket_1x05_P2.54mm_Vertical | 1 | Raspberry Pi - Real-Time-Clock-Modul (RTC), DS3231SN | RPI RTC CLOCK | 4.6 | [Link](https://www.reichelt.de/raspberry-pi-real-time-clock-modul-rtc-ds3231-rpi-rtc-clock-p224214.html?&nbc=1)|
@@ -17,7 +17,7 @@
 
 ## Additional Components for Assembling the Smart Toothbrush
 
-| **Notes** | **Quantity** | **Shop Description** | **Shop Item No.** | **Costs per unit in EUR** | **Shop** |
+| **Notes** | **Quantity** | **Shop Description** | **Shop Item No.** | **Costs per Unit in EUR** | **Shop** |
 | --- | --- | --- | --- | --- | --- |
 | PCB Boards | 1 | PCB 2L, HASL, 8BD | AIS-109 | 2,6 | [Link](https://aisler.net/)|
 | Stellar Stencil for the PCBs | 1 | Stencil, 100µm | AIS-103 | 6.69 | [Link](https://aisler.net/)|
@@ -43,8 +43,7 @@
 
 The design was created with KiCad (<https://www.kicad.org/>). KiCad is open source and free of charge.  
 
-You can find the latest PCB design, version 2.0, in the following directories: **Hardware/PCB/{Smart Toothbrush**
-**Version 2.0_KiCad, Smart Toothbrush Version 2.0_Gerber_files.zip}**. The design is user-friendly, offering pins for each component on the board. This allows for direct soldering of components to the board via pins, simplifying the process and saving time. Additionally, a mounting screw ensures the board's stable position within the toothbrush. For added convenience, the micro SD card slot is easily accessible on the front of the board.
+You can find the latest PCB design, version 2.0, in the following directories: hardware/PCB_design/{[smart_toothbrush_version_2.0_KiCad](https://github.com/mad-lab-fau/smart-toothbrush/tree/main/hardware/PCB_design/smart_toothbrush_version_2.0_KiCad), [smart_toothbrush_version_2.0_Gerber_files.zip](https://github.com/mad-lab-fau/smart-toothbrush/blob/main/hardware/PCB_design/smart_toothbrush_version_2.0_Gerber_files.zip)}. The design is user-friendly, offering pins for each component on the board. This allows for direct soldering of components to the board via pins, simplifying the process and saving time. Additionally, a mounting screw ensures the board's stable position within the toothbrush. For added convenience, the microSD card slot is easily accessible on the front of the board.
 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d69c306c-3e8a-4375-8fb1-4a2417f8b266)
