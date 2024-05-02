@@ -50,7 +50,7 @@ You can find the latest PCB design, version 2.0, in the following directories: h
 
 ## **Ordering New PCBs**
 
-To order new PCBs, we have had good experiences with Aisler (<https://aisler.net/>). If you use KiCad, you can install the AISLER Push for KiCad plugin [https://community.aisler.net/t/aisler-push-for-kicad/](https://community.aisler.net/t/aisler-push-for-kicad/88/1)) to directly push the PCB design from KiCad to Aisler.  Then, your PCB design is automatically checked by Aisler to avoid basic design errors. For a more efficient soldering process of the SMD components and the processor to the board, you can order a corresponding **stencil** for precise application of the solder paste.![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/c93a9ce7-ad7c-4034-9d83-bf522d1f4c31)
+To order new PCBs, we have had good experiences with Aisler (<https://aisler.net/>). If you use KiCad, you can install the AISLER Push for KiCad plugin ([https://community.aisler.net/t/aisler-push-for-kicad/](https://community.aisler.net/t/aisler-push-for-kicad/88/1)) to directly push the PCB design from KiCad to Aisler.  Then, your PCB design is automatically checked by Aisler to avoid basic design errors. For a more efficient soldering process of the SMD components and the processor to the board, you can order a corresponding **stencil** for precise application of the solder paste.![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/c93a9ce7-ad7c-4034-9d83-bf522d1f4c31)
 
 ## **Soldering the SMD Components on the Board** 
 To solder the SMD components on the board, you can use either a Hot Air Soldering Station, a Soldering Station, or a Reflow Oven. 
@@ -75,7 +75,7 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ## **Soldering All Other Components on the Board** 
 
-- First, start with the buttons, flatten the legs and then cut out the legs as shown in the picture 
+- Start with the buttons, flatten the legs and then cut them off as shown in the picture
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/40e19b00-2569-4971-8fe6-dfdf2c332e3e)
 
@@ -118,12 +118,11 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/e32b5bdb-e6e0-4eee-a5f4-7e71f289c6ec)
 
 - Next, solder the Real-Time-Clock-Module (RTC), DS3231SN on the PCB 
-- Given RTC 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/036261d7-aab1-4bef-b579-14181396c54f)
 
 - First, desolder the yellow battery on the back and remove the black pin socket 
-- To avoid damaging the RTC, remove the leg of each pin, e.g., with a side cutter, by simply cutting off one leg. Although this may seem unusual at first glance, we do not need to desolder the pins and solder new pins to the RTC using this method, as this can easily lead to a malfunction, e.g., due to a cold solder joint or destruction of the component
+- To avoid damaging the RTC, remove the leg of each pin, e.g., with a side cutter, by simply cutting off one leg. At first, it might seem strange, but with this approach, there's no need to remove and then re-solder new pins onto the RTC. This is beneficial because re-soldering can often cause issues such as cold solder joints or even damage to the component.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/ea5d06c9-a284-413d-8f26-fc3b33be0d76)
 
@@ -132,10 +131,18 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d58252aa-9335-45eb-bdaf-f097a6b6493b)
 
 - Then solder the legs of the RTC to the board on the front side 
-- The SD card board should be aligned parallell to the circuit board so that it fits well in the case later on 
+
+
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/098c196a-8778-4ca1-9248-47cbee0efde0)
+
+
+
+- The SD card board should be aligned parallell to the circuit board so that it fits well in the outer shell later on 
+
+
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/3bc9970e-71ba-425a-8c08-74346a39f7af)
-![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/098c196a-8778-4ca1-9248-47cbee0efde0)
+
 
 - Finally, use cables to connect the board with the battery contacts.  
 
