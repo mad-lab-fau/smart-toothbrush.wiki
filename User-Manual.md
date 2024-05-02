@@ -2,12 +2,12 @@
 - Download and install the Arduino IDE (https://www.arduino.cc/en/software) on your PC.
  
 To connect the board to the Arduino IDE:
-- Install the ESP32 board: Tools/Board/Board Manager.  
+- Install the ESP32 board: Tools/Board/Board Manager:  
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2b22f1e2-b7e2-4ba9-b206-706069eaf681)
 
-- Install all other required libraries via the Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Breakout 
-- Select the Board: Tools/Board/Board: “ESP32 Dev Module"/esp32/ESP32 Dev Module.
+- Install all other required libraries via the Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Breakout. 
+- Select the Board: Tools/Board/Board: “ESP32 Dev Module"/esp32/ESP32 Dev Module:
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/bd422cba-bc85-49ad-9e7d-16007a86870a)
 
