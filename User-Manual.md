@@ -48,7 +48,7 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/dc97d49e-0b09-4e68-a625-925018783539)
 
 2.	Close the Arduino IDE and disconnect the board from the computer by unplugging the USB connection
-3.	Insert the empty micro-SD card
+3.	Insert the empty microSD card
 4.	Flash the “**final_sequence**” code to the board
 
 4a.	Before and while connecting the board to the computer keep pressing the right button on the board.
