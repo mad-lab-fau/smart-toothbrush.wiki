@@ -132,19 +132,27 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 - Then solder the legs of the RTC to the board on the front side 
 
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/77fa4603-90c9-44df-94c3-e7274e37b27c)
 
-![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/098c196a-8778-4ca1-9248-47cbee0efde0)
+- Next, solder the Micro SD Breakout Board on the PCB. We use the pins of the Micro SD Breakout Board directly for this, although they are still pointing in the wrong direction. To do this, simply heat the solder with a soldering iron and then push the pins to the other side. 
 
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/7187d04f-b30b-4310-ab1f-1d5c823c174d)
 
+- Then remove the plastic spacer and solder the pins from above and below to the Micro SD Breakout Board  
 
-- The SD card board should be aligned parallell to the circuit board so that it fits well in the outer shell later on 
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/9b8e8937-bc96-4e5b-9e9f-786f5a15bd49)
+ 
+
+- The Micro SD Breakout Board should be aligned parallell to the circuit board so that it fits well in the outer shell later on 
 
 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/3bc9970e-71ba-425a-8c08-74346a39f7af)
 
+![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2bead81a-e15f-4a38-8d7e-12474e25cbe6)
 
-- Finally, use cables to connect the board with the battery contacts.  
+
+- Finally, connect the 3V and GND holes on the circuit board to the battery contacts using cables
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/1dab5c3b-b772-43de-b239-c1165bf5b3ee)
 
