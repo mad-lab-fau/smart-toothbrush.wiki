@@ -257,8 +257,8 @@ Use the Elegoo Mars printer for the outer shell. Best results were achieved with
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/68fa3478-84ec-41e0-932c-212fe631e2b5)
 
-- Now the case is complete
 - You can now insert the inner case into the outer case and secure it with the screws (M3, 16 mm). 
+- Now the smart toothbrush is complete.  
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/fb26617d-9587-4baa-a1b9-28ad54491eb5)
 
