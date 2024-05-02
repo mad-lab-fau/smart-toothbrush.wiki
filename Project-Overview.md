@@ -10,13 +10,13 @@ The smart toothbrush is a custom microcontroller board that is built around an *
 Below we show how we use the smart toothbrush at FAU's [Machine Learning and Data Analytics Lab](https://www.mad.tf.fau.de/).  
 
 # Key Features & Advantages 
--	The smart toothbrush does not differ significantly from a regular toothbrush in terms of handling and use
--	The outer case is waterproof and fully disinfectable
--	The measurements are taken automatically without any active intervention by the user
--	Low manufacturing costs thanks to standard components and low operating costs thanks to toothbrush with replaceable heads
--	Simple manufacturing and use of the toothbrush - no prior knowledge required, a documentation is available
--	Energy-efficient: Enables long battery operation
--	IMU data in research quality with a special focus on constant sampling rates without data loss
+-	The smart toothbrush does not differ significantly from a regular toothbrush in terms of handling and use. 
+-	The outer case is waterproof and fully disinfectable. 
+-	The measurements are taken automatically without any active intervention by the user.
+-	Low manufacturing costs thanks to standard components and low operating costs thanks to toothbrush with replaceable heads.
+-	Simple manufacturing and use of the toothbrush - no prior knowledge required, a documentation is available.
+-	Energy-efficient: Enables long battery operation.
+-	IMU data in research quality with a special focus on constant sampling rates without data loss.
 
 # Project Background & Concept 
 The advantage of measuring brushing behavior with the smart toothbrush is that you receive objectively measurable parameters. In addition, the person's normal toothbrushing behavior or routines are only slightly altered, and the smart toothbrush can therefore be seamlessly integrated into a person's life without any major effort or change to their daily routine. A data analysis can then be used to check e.g. the correlation of the data with the person's overall health.
