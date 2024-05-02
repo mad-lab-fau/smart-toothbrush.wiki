@@ -21,7 +21,7 @@ To connect the board to the Arduino IDE:
 
 
 - Before and while connecting the board to the computer, keep pressing the right button on the board. Once the serial adapter is plugged in and the cable connected via USB stop pressing. Select the correct Port, now you can flash code via the Upload button in the Arduino IDE. Then you can use the serial monitor to see what’s happening.
-- To Restart the ESP32 after flashing code, press the left button.
+- To Restart the ESP32 after flashing code, press the left button on the board.
 
 - Important: Some of the Lsm6ds3 IMUs are a slightly different version. It’s not possible to see which one it is on the IMU. Within the code there is a serial print, telling which version it is. It reads out the “who am I “register. 106 is the LSM6ds3-c, 105 the LSM6ds3. Everything is working the same way except the TAP_CFG1 register, that must be set correctly! You must therefore manually comment/uncomment the correct lines in the “**final_sequence**” code file!
 - If you set up a toothbrush with IMU 106 (IMU LSM6ds3-c), you can ignore the warning,  "can't reach the sensor", as the toothbrush is working correctly. 
@@ -41,7 +41,7 @@ To connect the board to the Arduino IDE:
 
 1b.	Flash the “**erase_flash**” code via the Upload button in the Arduino IDE.
 
-1c.	Restart the board via pressing the left button and use the serial monitor to see if it worked:
+1c.	Restart the board via pressing the left button on the board and use the serial monitor to see if it worked:
 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/dc97d49e-0b09-4e68-a625-925018783539)
@@ -60,7 +60,7 @@ To connect the board to the Arduino IDE:
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d9282c44-ebd1-4255-aebe-7b3944e9e649)
 
-6.	Restart the board via pressing the left button and use the serial monitor to see if it worked:
+6.	Restart the board via pressing the left button on the board and use the serial monitor to see if it worked:
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/cf59125a-06e3-45c4-90b7-dd85e8cc929e)
 
