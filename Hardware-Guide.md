@@ -1,5 +1,5 @@
-# Components needed to manufacture a smart toothbrush
-## Electronic components for assembling the PCB
+# Components Needed to Manufacture a Smart Toothbrush
+## Electronic Components for Assembling the PCB
 
 | Reference on the board | Notes | Footprint | Quantity | Shop Description | Shop Item No. | Costs per unit in EUR | Shop |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@
 | IMU | Inertial Measurement Unit (IMU) | PinSocket_1x04_P2.54mm_Vertical | 1 | GY-LSM6DS3 6-Wege-Modul  Stöße, Neigungen, Bewegungen, Taps, Schritte, Temperatur messen | 604811 | 2.58 | [Link](https://www.christians-shop.de/GY-LSM6DS3-6-Wege-Modul-Stoesse-Neigungen-Bewegungen-Taps-Schritte-Temperatur-messen) |
 
 
-## Additional components for assembling the smart toothbrush  
+## Additional Components for Assembling the Smart Toothbrush
 
 | **Notes** | **Quantity** | **Shop Description** | **Shop Item No.** | **Costs per unit in EUR** | **Shop** |
 | --- | --- | --- | --- | --- | --- |
@@ -49,11 +49,11 @@ You can find the latest PCB design, version 2.0, in the following directories: *
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d69c306c-3e8a-4375-8fb1-4a2417f8b266)
 
-## **Ordering new PCBs**
+## **Ordering New PCBs**
 
 To order new PCBs, we have had good experiences with Aisler (<https://aisler.net/>). If you use KiCad, you can install the AISLER Push for KiCad plugin [https://community.aisler.net/t/aisler-push-for-kicad/](https://community.aisler.net/t/aisler-push-for-kicad/88/1)) to directly push the PCB design from KiCad to Aisler.  Then, your PCB design is automatically checked by Aisler to avoid basic design errors. For a more efficient soldering process of the SMD components and the processor to the board, you can order a corresponding **stencil** for precise application of the solder paste.![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/c93a9ce7-ad7c-4034-9d83-bf522d1f4c31)
 
-## **Soldering the SMD components on the board** 
+## **Soldering the SMD Components on the Board** 
 To solder the SMD components on the board, you can use either a Hot Air Soldering Station, a Soldering Station, or a Reflow Oven. 
 We used the T-962 Infrared Reflow Oven and solder paste with a melting point of 138℃. Place the stencil over the PCB and apply solder paste with a card such as credit card. After removing the stencil, solder paste should be evenly distributed over all contact surfaces. 
 Next, place the processor and the other SMD components on the board. 
@@ -74,7 +74,7 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 
 
-## **Soldering all other components on the board** 
+## **Soldering All Other Components on the Board** 
 
 - First, start with the buttons, flatten the legs and then cut out the legs as shown in the picture 
 
@@ -143,15 +143,15 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/1dab5c3b-b772-43de-b239-c1165bf5b3ee)
 
 
-## **Troubleshooting in the electronics** 
+## **Troubleshooting in the Electronics** 
 - Cold solder joints or other connections that have not been soldered correctly can be checked with a multimeter. Simply look at the circuit diagram and check the connections with a multimeter.
 - Also check the connections from the pads of the PCB to the pads of the processor, as sometimes not all the pads of the processor are soldered to the PCB with the solder paste. In this case, simply re-solder manually with solder and check for a connection. 
 
-## **Editing the design of the case**
+## **Editing the Design of the Case**
 
 - If you want to make changes to the case, you can use the Fusion-360  software (<https://www.autodesk.de/products/fusion-360>). There is a  free limited home-based, non-commercial personal edition or a student  license available.
 - Then export the changed files as **.stl files**.
-## **Printing the cover and outer case**
+## **Printing the Cover and Outer Case**
 - Resin printing is necessary for the cover and outer shell because it needs to be  fully disinfectable and hygienic. Only the resin print then leads to  a smooth surface of the outer case.
 - For the preparation of the files for printing, you can use Chitubox, a  Resin 3D Printing Slicer software  (<https://www.chitubox.com/en/index>). There is a basic free version of Chitubox available: CHITUBOX Basic is a free 3D printing software (slicer) that slices and converts 3D mesh files into printable files.
 - In the following we use an **ELEGOO Mars Resin 3D Printer**
@@ -163,7 +163,7 @@ Use the Elegoo Mars printer for the outer shell. Best results were achieved with
 - Before each print: Clean the build plate and the resin tank with isopropanol
 
 
-### Printing the cover 
+### Printing the Cover 
 - Fill in the resin and start printing. Printing the cover takes around 20 minutes
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/23b48635-72f6-426f-b064-e4995240f2b3)
@@ -182,7 +182,7 @@ Use the Elegoo Mars printer for the outer shell. Best results were achieved with
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/07a84639-8b78-4adc-9c98-d1b53ff152a6)
 
-### Printing the outer shell 
+### Printing the Outer Shell 
 - Printing the shell takes around 16 hours!
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2c68159e-c4f1-46bf-a8ef-769c42ed4212)
@@ -200,7 +200,7 @@ Use the Elegoo Mars printer for the outer shell. Best results were achieved with
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/b76f51c0-94c9-49d0-b3bf-51cc6aefc0b6)
 
-## **Printing the inner component**
+## **Printing the Inner Component**
 
 - We printed the inner part with the Ultimaker 3D printer. To generate the files for the printing process, the Ultimaker Cura software can be used <https://ultimaker.com/software/ultimaker-cura/>
 - Next, we use an Ultimaker 2+ 3D Printer and the Ultimaker Cura software
@@ -214,7 +214,7 @@ Use the Elegoo Mars printer for the outer shell. Best results were achieved with
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/0352cbd5-ef38-4e9d-a9cb-aa1ec62e8e89)
 
 
-## **Assembling the toothbrush**
+## **Assembling the Toothbrush**
 - Take the Aronal toothbrush and cut off about 1.6 cm from the upper part of the toothbrush
 - You can use a simple hand saw and a file to remove any excess material so that the piece fits into the hole of the outer case of the toothbrush
 
