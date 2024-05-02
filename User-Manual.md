@@ -1,4 +1,4 @@
-# Arduino setup and instructions
+# Arduino Setup and Instructions
 - Download and install the Arduino IDE (https://www.arduino.cc/en/software) on your PC
  
 To connect the board to the Arduino IDE:
@@ -29,7 +29,7 @@ Library Manager: SD, Adafruit BusIO, Preferences, RTClib, SparkFun LSM6Ds3 Break
 
 
 
-# Setting up and starting the smart toothbrush
+# Setting up and Starting the Smart Toothbrush
 - Use the USB to TTL serial converter and insert the pins of the converter into the socket of the board as shown in the picture
 - Please note that only the first five pins are used, so check the orientation of the converter! 
 - Then you can use the USB 2.0 A to Mini B cable to connect the board via the converter to the computer 
