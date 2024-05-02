@@ -75,28 +75,28 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ## **Soldering All Other Components on the Board** 
 
-- Start with the buttons, flatten the legs and then cut them off as shown in the picture
+- Start with the buttons, flatten the legs and then cut them off as shown in the picture.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/40e19b00-2569-4971-8fe6-dfdf2c332e3e)
 
-- Then, solder the two buttons to the corresponding pads
+- Then, solder the two buttons to the corresponding pads.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/677e0cdb-f6b7-4532-82e6-4d2d03d21852)
 
-- Next, position and solder the angled connector block with 5 pins on the board. It is required for the USB connection
+- Next, position and solder the angled connector block with 5 pins on the board. It is required for the USB connection.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/5df34161-2586-4678-8c2b-04631ca84551)
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2685c174-d749-4f00-925b-adba853d1f0a)
 
-- Then,  take the resistor with 8.20 kOhm and solder it between the T3 and the GND connection on the front of the PCB and clip off the connection wires from the resistor
+- Then,  take the resistor with 8.20 kOhm and solder it between the T3 and the GND connection on the front of the PCB and clip off the connection wires from the resistor.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d7260aa1-e38f-4db4-99b0-7a200814177c)
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/b632a416-2e65-4729-b379-c80bb4165fd2)
 
-- Then, solder the IMU GY-LSM6DS3 to the PCB as follows on the back of the PCB 
-- Adapt the existing pin headers to accommodate configurations of 1 x 1 pin and 1 x 4 pins and then set the pins as shown in the table and in the pictures to connect the IMU to the PCB 
+- Then, solder the IMU GY-LSM6DS3 to the PCB as follows on the back of the PCB. 
+- Adapt the existing pin headers to accommodate configurations of 1 x 1 pin and 1 x 4 pins and then set the pins as shown in the table and in the pictures to connect the IMU to the PCB. 
 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/29644fea-36b8-4ba2-b622-ff518876e749)
@@ -111,26 +111,26 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/9a9e04b3-b06e-4d05-b7be-dfc52dca058e)
 
-- Then, solder the pins on the front to the PCB and the pins on the back to the IMU 
+- Then, solder the pins on the front to the PCB and the pins on the back to the IMU. 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/8e3cf7ec-f5e5-4c66-97ac-f6d1d67291e2)
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/e32b5bdb-e6e0-4eee-a5f4-7e71f289c6ec)
 
-- Next, solder the Real-Time-Clock-Module (RTC), DS3231SN on the PCB 
+- Next, solder the Real-Time-Clock-Module (RTC), DS3231SN on the PCB. 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/036261d7-aab1-4bef-b579-14181396c54f)
 
-- First, desolder the yellow battery on the back and remove the black pin socket 
+- First, desolder the yellow battery on the back and remove the black pin socket. 
 - To avoid damaging the RTC, remove the leg of each pin, e.g., with a side cutter, by simply cutting off one leg. At first, it might seem strange, but with this approach, there's no need to remove and then re-solder new pins onto the RTC. This is beneficial because re-soldering can often cause issues such as cold solder joints or even damage to the component.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/ea5d06c9-a284-413d-8f26-fc3b33be0d76)
 
-- Then position the RTC on the back of the board and use the available holes on the board to insert the legs of the RTC
+- Then position the RTC on the back of the board and use the available holes on the board to insert the legs of the RTC.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d58252aa-9335-45eb-bdaf-f097a6b6493b)
 
-- Then solder the legs of the RTC to the board on the front side 
+- Then solder the legs of the RTC to the board on the front side. 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/77fa4603-90c9-44df-94c3-e7274e37b27c)
 
@@ -138,12 +138,12 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/7187d04f-b30b-4310-ab1f-1d5c823c174d)
 
-- Then remove the plastic spacer and solder the pins from above and below to the Micro SD Breakout Board  
+- Then remove the plastic spacer and solder the pins from above and below to the Micro SD Breakout Board.  
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/9b8e8937-bc96-4e5b-9e9f-786f5a15bd49)
  
 
-- The Micro SD Breakout Board should be aligned parallell to the circuit board so that it fits well in the outer shell later on 
+- The Micro SD Breakout Board should be aligned parallell to the circuit board so that it fits well in the outer shell later on. 
 
 
 
@@ -152,7 +152,7 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2bead81a-e15f-4a38-8d7e-12474e25cbe6)
 
 
-- Finally, connect the 3V and GND holes on the circuit board to the battery contacts using cables
+- Finally, connect the 3V and GND holes on the circuit board to the battery contacts using cables.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/1dab5c3b-b772-43de-b239-c1165bf5b3ee)
 
@@ -168,26 +168,26 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 ## **Printing the Cover and Outer Case**
 - Resin printing is necessary for the cover and outer shell because it needs to be  fully disinfectable and hygienic. Only the resin print then leads to  a smooth surface of the outer case.
 - For the preparation of the files for printing, you can use Chitubox, a  Resin 3D Printing Slicer software  (<https://www.chitubox.com/en/index>). There is a basic free version of Chitubox available: CHITUBOX Basic is a free 3D printing software (slicer) that slices and converts 3D mesh files into printable files.
-- In the following we use an **ELEGOO Mars Resin 3D Printer**
+- In the following we use an **ELEGOO Mars Resin 3D Printer**.
 
 Use the Elegoo Mars printer for the outer shell. Best results were achieved with the **Elegoo rapid Resin in white**.
  Make sure to stick to the orientation, because the surface in the back will be smoother this way. This is important for correct sealing with the O-ring.
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/8c0776e8-c750-48ac-a455-19a01a9244ed)
 - **Important**: To avoid possible damage to the LCD screen of the  printer, always check that there is no leftover material on the bottom  of the display before the build plate is lowered. This is particularly important if printing is started a second time and there may be  support material at the bottom.
-- Before each print: Clean the build plate and the resin tank with isopropanol
+- Before each print: Clean the build plate and the resin tank with isopropanol.
 
 
 ### Printing the Cover 
-- Fill in the resin and start printing. Printing the cover takes around 20 minutes
+- Fill in the resin and start printing. Printing the cover takes around 20 minutes.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/23b48635-72f6-426f-b064-e4995240f2b3)
 
-- Make sure to be gentle when removing it from the print plate, because it breaks easily
+- Make sure to be gentle when removing it from the print plate, because it breaks easily.
 - Then use the ELEGOO Mercury Wash Station to wash and clean the print.  Two to three minutes are enough. Otherwise, simply use a box filled with isopropanol.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/a600a2bf-69a8-4709-9de8-206d43d9bc4a)
 
-- Next, wait until the model is dry and check that it is clean
+- Next, wait until the model is dry and check that it is clean.
 - Finally use an Elegoo  Mercury cure station. For us, **5 minutes** worked quite well. It´s  important to use the right curing time so that the print is solid but not porous and bridging.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d49b317d-de41-45af-8e61-118c8b056104)
@@ -210,32 +210,32 @@ Use the Elegoo Mars printer for the outer shell. Best results were achieved with
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/34f1a277-f458-42d2-82b1-8df13a535b56)
 
-- Result 
+- Result: 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/b76f51c0-94c9-49d0-b3bf-51cc6aefc0b6)
 
 ## **Printing the Inner Component**
 
-- We printed the inner part with the Ultimaker 3D printer. To generate the files for the printing process, the Ultimaker Cura software can be used <https://ultimaker.com/software/ultimaker-cura/>
-- Next, we use an **Ultimaker 2+ 3D Printer** and the Ultimaker Cura software
+- We printed the inner part with the Ultimaker 3D printer. To generate the files for the printing process, the Ultimaker Cura software can be used <https://ultimaker.com/software/ultimaker-cura/>.
+- Next, we use an **Ultimaker 2+ 3D Printer** and the Ultimaker Cura software.
 - To print the inner component, Import the STL file and use the standard settings with a **layer height** of **0.06mm.** If the print fails, first check that you set the correct layer height! For us, a **layer height** of **0.06mm** worked quite well! Additionally, you can set the **Build Plate Adhesion** to **brim**, which worked quite well for us. 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/4f3d6032-8bcf-4131-b53f-d493b9c37079)
 
-- We used the filament **pla white (1613)** 
+- We used the filament **pla white (1613)**. 
 - Printing each inner cover takes around two and a half hours.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/0352cbd5-ef38-4e9d-a9cb-aa1ec62e8e89)
 
 
 ## **Assembling the Toothbrush**
-- Take the Aronal toothbrush and cut off about 1.6 cm from the upper part of the toothbrush
-- You can use a simple hand saw and a file to remove any excess material so that the piece fits into the hole of the outer case of the toothbrush
+- Take the Aronal toothbrush and cut off about 1.6 cm from the upper part of the toothbrush.
+- You can use a simple hand saw and a file to remove any excess material so that the piece fits into the hole of the outer case of the toothbrush.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/0af3c304-9e66-4c19-8331-1580176adc72)
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/5e74f651-5ded-41fb-ada7-5442c082837b)
 
-- Use two-component glue to glue the piece into the hole of the outer case of the toothbrush
+- Use two-component glue to glue the piece into the hole of the outer case of the toothbrush.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2273e3da-90d9-42d4-8b31-d2d84593a614)
 
@@ -243,17 +243,17 @@ Use the Elegoo Mars printer for the outer shell. Best results were achieved with
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d3cafd52-9960-4522-ad38-b9e700345dc5)
 
-- **Prepare the inner case**
-- Then take the thread and insert it into the hole
+- **Prepare the inner case**.
+- Then take the thread and insert it into the hole.
 - Next, use the screw to mount the board in the inner case.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/ac20aecc-43e9-4424-a346-cb2804537389)
 
-- Then glue the cover and the inner case together
+- Then glue the cover and the inner case together.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/b44c5920-11d9-4161-ac02-d9619590b3fe)
 
-- Place the O-ring on the cover as shown in the picture
+- Place the O-ring on the cover as shown in the picture.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/68fa3478-84ec-41e0-932c-212fe631e2b5)
 
