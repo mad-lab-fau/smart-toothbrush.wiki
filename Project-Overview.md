@@ -45,7 +45,7 @@ The recorded data can then be used to analyze the toothbrush behavior, as it all
 
 # Open Collaboration: How to Access Project Resources and Contribute
 To make this project open and accessible to everyone, we publish all required information and materials here in this project. All required hardware and software files as well as the instructions for manufacturing and setting up the toothbrush are provided. The files can be found in the code section of this GitHub project, and the documentation can be found here in the Wiki section.  
-We are always happy to receive feedback and contributions. If you run into any issues or have any questions, please open an [issue on GitHub](https://github.com/mad-lab-fau/smart-toothbrush/issues) 
+We are always happy to receive feedback and contributions. If you run into any issues or have any questions, please open an [issue on GitHub](https://github.com/mad-lab-fau/smart-toothbrush/issues).  
 
 
 
