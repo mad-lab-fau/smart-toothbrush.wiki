@@ -74,7 +74,7 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 
 ## **Soldering All Other Components on the Board** 
-
+### Buttons 
 - Start with the buttons, flatten the legs and then cut them off as shown in the picture.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/40e19b00-2569-4971-8fe6-dfdf2c332e3e)
@@ -83,18 +83,21 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/677e0cdb-f6b7-4532-82e6-4d2d03d21852)
 
+### Angled Connector Block
 - Next, position and solder the angled connector block with 5 pins on the board. It is required for the USB connection.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/5df34161-2586-4678-8c2b-04631ca84551)
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2685c174-d749-4f00-925b-adba853d1f0a)
 
+### Resistor 
 - Then,  take the resistor with 8.20 kOhm and solder it between the T3 and the GND connection on the front of the PCB and clip off the connection wires from the resistor.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d7260aa1-e38f-4db4-99b0-7a200814177c)
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/b632a416-2e65-4729-b379-c80bb4165fd2)
 
+### IMU 
 - Then, solder the IMU GY-LSM6DS3 to the PCB as follows on the back of the PCB. 
 - Adapt the existing pin headers to accommodate configurations of 1 x 1 pin and 1 x 4 pins and then set the pins as shown in the table and in the pictures to connect the IMU to the PCB. 
 
@@ -117,6 +120,7 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/e32b5bdb-e6e0-4eee-a5f4-7e71f289c6ec)
 
+### RTC 
 - Next, solder the Real-Time-Clock-Module (RTC), DS3231SN on the PCB. 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/036261d7-aab1-4bef-b579-14181396c54f)
@@ -134,6 +138,7 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/77fa4603-90c9-44df-94c3-e7274e37b27c)
 
+### Micro SD Breakout Board
 - Next, solder the Micro SD Breakout Board on the PCB. We use the pins of the Micro SD Breakout Board directly for this, although they are still pointing in the wrong direction. To do this, simply heat the solder with a soldering iron and then push the pins to the other side. 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/7187d04f-b30b-4310-ab1f-1d5c823c174d)
@@ -151,7 +156,7 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/2bead81a-e15f-4a38-8d7e-12474e25cbe6)
 
-
+### Cables 
 - Finally, connect the 3V and GND holes on the circuit board to the battery contacts using cables.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/1dab5c3b-b772-43de-b239-c1165bf5b3ee)
@@ -238,6 +243,7 @@ We used the following print settings:
 
 
 ## **Assembling the Toothbrush**
+### Toothbrush and Outer Shell 
 - Take the Aronal toothbrush and cut off about 1.6 cm from the upper part of the toothbrush.
 - You can use a simple hand saw and a file to remove any excess material so that the piece fits into the hole of the outer case of the toothbrush.
 
@@ -252,8 +258,8 @@ We used the following print settings:
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/d3cafd52-9960-4522-ad38-b9e700345dc5)
 
-- **Prepare the inner case**.
-- Then take the thread and insert it into the hole.
+### Inner Case and Cover
+- Take the thread and insert it into the hole.
 - Next, use the screw to mount the board in the inner case.
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/ac20aecc-43e9-4424-a346-cb2804537389)
