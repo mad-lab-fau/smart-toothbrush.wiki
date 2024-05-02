@@ -139,7 +139,7 @@ Then, depending on your solder paste, choose a reflow curve. If you use the T-96
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/77fa4603-90c9-44df-94c3-e7274e37b27c)
 
 ### Micro SD Breakout Board
-- Next, solder the Micro SD Breakout Board on the PCB. We use the pins of the Micro SD Breakout Board directly for this, although they are still pointing in the wrong direction. To do this, simply heat the solder with a soldering iron and then push the pins to the other side. 
+- Next, solder the Micro SD Breakout Board on the PCB. We use the pins of the Micro SD Breakout Board directly for this, although they are on the wrong side. To do this, simply heat the solder with a soldering iron and then push the pins to the other side. 
 
 ![image](https://github.com/mad-lab-fau/smart-toothbrush/assets/96525491/7187d04f-b30b-4310-ab1f-1d5c823c174d)
 
